@@ -20,16 +20,10 @@
 - **[Principal researcher in Global Emergency Care](https://ki.varbi.com/se/what:job/jobID:990017/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-18 · Salaried post
 
-### 4 new, scoring 30 or above
+### 1 new, scoring 30 or above
 
-- **[JOB VACANCY_ KENYA MISSION (COUNTRY) FINANCE & HR MANAGER – NAIROBI AND FIELD SITES – M/F](https://ngojobsinafrica.com/job/job-vacancy_-kenya-mission-country-finance-hr-manager-nairobi-and-field-sites-m-f/)** (91) `LMIC/focus`  
-  Ngojobsinafrica · Kenya · RSS:NGO Jobs Africa Kenya
-- **[Roving ICT Officer](https://ngojobsinafrica.com/job/roving-ict-officer-2/)** (42) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Finance Assistant](https://ngojobsinafrica.com/job/finance-assistant-286/)** (42) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[DRC People Operations & Duty of Care Associate (Fixed-Term)](https://ngojobsinafrica.com/job/drc-people-operations-duty-of-care-associate-fixed-term/)** (37) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Zambia
+- **[OFFICIER DE SECURITE ET ACCES HUMANIATIRE](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Beni-DRC/OFFICIER-DE-SECURITE-ET-ACCES-HUMANIATIRE_Requisition-2026201747)** (41) `LMIC`  
+  FHI 360 · Congo, Dem. Rep. · Workday:FHI 360
 
 ### Closing within 3 days
 
@@ -43,7 +37,7 @@
   Lunds universitet · Sweden · closes 2026-12-01 · Sitemap:Varbi Lund University
 
 ---
-425 open positions on the board, 4 of the new ones LMIC-related. 15 fully funded doctoral routes on the PhD page.
+425 open positions on the board, 1 of the new ones LMIC-related. 15 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
