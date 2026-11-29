@@ -22,23 +22,6 @@
 - **[Doctoral position in Systematic Theology or in Global Christianity and Interreligious Relations, with a thematic focus on Political Theology in Pluralist Societies](https://lu.varbi.com/se/what:job/jobID:986946/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2026-12-20 · Salaried post
 
-### 7 new, scoring 30 or above
-
-- **[Postdoctoral researcher in interventions to prevent mother-to-child transmission of HIV among young women in Tanzania](https://jobrxiv.org/job/postdoctoral-researcher-in-interventions-to-prevent-mother-to-child-transmission-of-hiv-among-young-women-in-tanzania/)** (105) `LMIC/focus`  
-  Jobfront Academia · Tanzania · RSS:jobRxiv postdoc
-- **[Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses](https://jobrxiv.org/job/postdoctoral-researcher-in-infection-immunology-and-next-generation-diagnostics-for-mosquito-borne-viruses/)** (59) `focus`  
-  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
-- **[Terms of Reference for External Statutory Audit for Year 2026](https://ngojobsinafrica.com/job/terms-of-reference-for-external-statutory-audit-for-year-2026/)** (40) `focus`  
-  Ngojobsinafrica · Germany · RSS:NGO Jobs Africa Kenya
-- **[Research Assistant, LGBTQA+ Youth Mental Health and Substance Use](https://jobrxiv.org/job/research-assistant-lgbtqa-youth-mental-health-and-substance-use/)** (39)  
-  Jobfront Academia · Australia · RSS:jobRxiv research assistant
-- **[Director, Vaccines Real-World Evidence Scientist / Epidemiologist](https://jobrxiv.org/job/director-vaccines-real-world-evidence-scientist-epidemiologist/)** (39)  
-  Jobfront Industry · location not stated · RSS:jobRxiv scientist
-- **[Assistant Professor of Public Health Epidemiology, with a focus on Health Inequalities and Harm Reduction](https://jobrxiv.org/job/assistant-professor-of-public-health-epidemiology-with-a-focus-on-health-inequalities-and-harm-reduction/)** (39)  
-  Jobfront Academia · location not stated · RSS:jobRxiv faculty
-- **[SAFETY & SECURITY MANAGER _ BORNO STATE](https://ngojobsinafrica.com/job/safety-security-manager-_-borno-state/)** (32) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-
 ### Closing within 3 days
 
 - **[Postdoctoral fellow in Economic History](https://lu.varbi.com/se/what:job/jobID:986704/type:job/where:4/apply:1)** (35)  
@@ -51,7 +34,7 @@
   Lunds universitet · Sweden · closes 2026-12-01 · Sitemap:Varbi Lund University
 
 ---
-431 open positions on the board, 4 of the new ones LMIC-related. 15 fully funded doctoral routes on the PhD page.
+428 open positions on the board, 0 of the new ones LMIC-related. 15 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 

@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T08:38:26+00:00",
-  "duration_seconds": 209.2,
-  "sources_ok": 49,
+  "generated_at": "2026-11-29T21:18:44+00:00",
+  "duration_seconds": 259.4,
+  "sources_ok": 47,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 510,
-    "unique_ids": 466,
-    "carried_over": 0,
-    "delisted_by_source": 14,
+    "fetched": 470,
+    "unique_ids": 462,
+    "carried_over": 36,
+    "delisted_by_source": 5,
     "expired_dropped": 0,
     "aged_out_no_deadline": 14,
-    "duplicates_collapsed": 21,
-    "published": 431,
-    "gate_rejected": 779,
+    "duplicates_collapsed": 20,
+    "published": 428,
+    "gate_rejected": 783,
     "lmic_duty_station": 125,
     "lmic_focus": 172,
     "with_location": 283,
@@ -35,11 +35,11 @@
         "Supervision enquiry, Simon Reid: deadline 2026-10-19 has passed"
       ]
     },
-    "digest_items": 20
+    "digest_items": 13
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 15 failed, 1274 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 15 failed, 1238 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 5 postings",
     "greenhouse:resolvetosavelives": "ok: 3 postings",
@@ -90,8 +90,8 @@
     "sitemap:Varbi Uppsala University": "ok: 77 entries",
     "workable:evidence-action": "ok: 70 postings",
     "workable:villagereach": "ok: 0 postings",
-    "workday:FHI 360": "ok: 40 postings",
-    "workday:Management Sciences for Health": "ok: 16 postings",
+    "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
+    "workday:Management Sciences for Health": "error: 429 from https://msh.wd503.myworkdayjobs.com/wday/cxs/msh/External/jobs",
     "workday:PATH": "ok: 59 postings",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
