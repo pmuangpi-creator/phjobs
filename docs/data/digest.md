@@ -1,14 +1,14 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Hong Kong PhD Fellowship Scheme 2027/28** — Hong Kong Research Grants Council, closes 2026-12-01 (in 1 day) _(inferred date)_  
+- **Hong Kong PhD Fellowship Scheme 2027/28** — Hong Kong Research Grants Council, closes 2026-12-01 (today) _(inferred date)_  
   Check the RGC page for the published 2027/28 dates. The date above is a pattern from the 2026/27 cycle, not a published one. No home-institution requirement, which is why it stays on the list, but it selects heavily on publication record.
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 18 days)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 17 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
 ### 1 new fully funded doctoral route
 
-- **[Doctoral Student in TAM metabolism](https://lu.varbi.com/se/what:job/jobID:995102/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-20 · Salaried post
+- **[Phd position in integrated policy for planetary health sustainable pharmaceutical policy](https://www.academictransfer.com/en/jobs/365938/phd-position-in-integrated-policy-for-planetary-health-sustainable-pharmaceutical-policy/)**  
+  Institution not stated · Netherlands · Salaried post
 
 ### Funded doctoral routes closing within 21 days
 
@@ -29,27 +29,29 @@
 - **[Doctoral Student in TAM metabolism](https://lu.varbi.com/se/what:job/jobID:995102/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2026-12-20 · Salaried post
 
-### 6 new, scoring 30 or above
+### 9 new, scoring 30 or above
 
-- **[HIV Data Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Senegal-Any/HIV-Data-Officer_Requisition-2026201672)** (67) `LMIC/focus`  
-  FHI 360 · Senegal · Workday:FHI 360
-- **[STRIDES Technical Director](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Dhaka-Bangladesh/STRIDES-Technical-Director_Requisition-2026200000)** (65) `LMIC/focus`  
-  FHI 360 · Bangladesh · Workday:FHI 360
-- **[Operations Assistant](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Maiduguri-Nigeria/Operations-Assistant_Requisition-2026201759)** (57) `LMIC/focus`  
-  FHI 360 · Nigeria · Workday:FHI 360
-- **[Senior Regional Technical Officer (SRTO) – Laboratory Services - Iringa](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Iringa-Tanzania/Senior-Regional-Technical-Officer--SRTO----Laboratory-Services---Iringa_Requisition-2026201698)** (57) `LMIC/focus`  
-  FHI 360 · Tanzania · Workday:FHI 360
-- **[Project Coordinator ReAct](https://uu.varbi.com/se/what:job/jobID:996007/type:job/where:4/apply:1)** (38) `focus`  
-  Uppsala universitet · Sweden · closes 2026-12-09 · Sitemap:Varbi Uppsala University
-- **[Postdoctoral Researcher in Biostatistics](https://ki.varbi.com/se/what:job/jobID:994940/type:job/where:4/apply:1)** (37)  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-20 · Sitemap:Varbi Karolinska Institutet
+- **[Consultancy: In-Country Scoping for an Integrated Child Survival Program in Northern Nigeria](https://ngojobsinafrica.com/job/consultancy-in-country-scoping-for-an-integrated-child-survival-program-in-northern-nigeria/)** (62) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
+- **[Cost Research Advisor](https://ngojobsinafrica.com/job/cost-research-advisor-3/)** (60) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Kenya
+- **[Consultancy: Product and Supplier Landscape Analysis for an Integrated Child Survival Program in Northern Nigeria](https://ngojobsinafrica.com/job/consultancy-product-and-supplier-landscape-analysis-for-an-integrated-child-survival-program-in-northern-nigeria/)** (57) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
+- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
+  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Kenya
+- **[Driver](https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Southwest/Driver_R5270)** (44) `LMIC/focus`  
+  Management Sciences for Health · Ethiopia · Workday:Management Sciences for Health
+- **[Research Assistant (ITD-DIB-2026-19-R)](https://jobs.lshtm.ac.uk/rss/click.aspx?ref=ITD-DIB-2026-19-R)** (42) `focus`  
+  Academic · United Kingdom · RSS:LSHTM infectious and tropical diseases
+- **[Assistant Professor in Dementia Epidemiology and Data Science](https://jobrxiv.org/?post_type=job_listing&p=163436)** (37)  
+  Jobfront Academia · location not stated · RSS:jobRxiv faculty
+- **[DRC People Operations & Duty of Care Associate (Fixed-Term)](https://ngojobsinafrica.com/job/drc-people-operations-duty-of-care-associate-fixed-term/)** (37) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
+- **[Postdoctoral researcher in language documentation and language description](https://uu.varbi.com/se/what:job/jobID:990787/type:job/where:4/apply:1)** (35)  
+  Uppsala universitet · Sweden · closes 2026-12-22 · Sitemap:Varbi Uppsala University
 
 ### Closing within 3 days
 
-- **[Postdoctoral fellow in Economic History](https://lu.varbi.com/se/what:job/jobID:986704/type:job/where:4/apply:1)** (35)  
-  Lunds universitet · Sweden · closes 2026-11-30 · Sitemap:Varbi Lund University
-- **[Postdoctoral position in epigenomic data analysis](https://uu.varbi.com/se/what:job/jobID:984839/type:job/where:4/apply:1)** (33)  
-  Uppsala universitet · Sweden · closes 2026-11-30 · Sitemap:Varbi Uppsala University
 - **[Postdoctoral researcher in the Unit of Occupational Medicine, Institute of Environmental Medicine](https://ki.varbi.com/se/what:job/jobID:986046/type:job/where:4/apply:1)** (37)  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-01 · Sitemap:Varbi Karolinska Institutet
 - **[Post-doctoral fellow in climate modelling of volcanic super-eruptions and epidemics](https://lu.varbi.com/se/what:job/jobID:983398/type:job/where:4/apply:1)** (37)  
@@ -58,9 +60,11 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-03 · Sitemap:Varbi Karolinska Institutet
 - **[Postdoctoral Researcher in Machine Learning and Health Economics for Alzheimer’s Disease and Related dementias](https://ki.varbi.com/en/what:job/jobID:987373/type:job/where:4/apply:1)** (42)  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-03 · Sitemap:Varbi Karolinska Institutet
+- **[Postdoctoral Researcher in Human-AI Decision-Making in Healthcare](https://uu.varbi.com/se/what:job/jobID:985810/type:job/where:4/apply:1)** (34)  
+  Uppsala universitet · Sweden · closes 2026-12-04 · Sitemap:Varbi Uppsala University
 
 ---
-424 open positions on the board, 5 of the new ones LMIC-related. 16 fully funded doctoral routes on the PhD page.
+425 open positions on the board, 7 of the new ones LMIC-related. 17 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
