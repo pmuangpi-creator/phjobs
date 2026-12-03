@@ -1,19 +1,17 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 16 days)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 15 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
-### 5 new fully funded doctoral routes
+### 4 new fully funded doctoral routes
 
-- **[Doktorand i medicinsk vetenskap](https://umu.varbi.com/se/what:job/jobID:995537/type:job/where:4/apply:1)**  
-  Umeå universitet · Sweden · closes 2026-12-14 · Salaried post
-- **[Doktorand](https://lu.varbi.com/se/what:job/jobID:996121/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-22 · Salaried post
-- **[Phd position in petct imaging of infection and inflammation in icu patients](https://www.academictransfer.com/en/jobs/365991/phd-position-in-petct-imaging-of-infection-and-inflammation-in-icu-patients/)**  
+- **[PhD position in Chemistry, with a specialization in Biophysical Chemistry](https://umu.varbi.com/se/what:job/jobID:997206/type:job/where:4/apply:1)**  
+  Umeå universitet · Sweden · closes 2027-01-10 · Salaried post
+- **[Doktorand inom området medicinsk psykologi](https://uu.varbi.com/se/what:job/jobID:992923/type:job/where:4/apply:1)**  
+  Uppsala universitet · Sweden · closes 2026-12-23 · Salaried post
+- **[Phd position in development of novel trehalose based radiopharmaceuticals for in vivo tuberculosis detection with positron emis](https://www.academictransfer.com/en/jobs/366043/phd-position-in-development-of-novel-trehalose-based-radiopharmaceuticals-for-in-vivo-tuberculosis-detection-with-positron-emis/)**  
   Institution not stated · Netherlands · Salaried post
-- **[Phd position in novel stent design for peripheral arterial disease](https://www.academictransfer.com/en/jobs/365992/phd-position-in-novel-stent-design-for-peripheral-arterial-disease/)**  
-  Institution not stated · Netherlands · Salaried post
-- **[Phd position in advanced petct imaging in cardiovascular infections](https://www.academictransfer.com/en/jobs/365994/phd-position-in-advanced-petct-imaging-in-cardiovascular-infections/)**  
+- **[Phd position in smart responsive nanomedicines to target drugs for cancer therapy](https://www.academictransfer.com/en/jobs/366045/phd-position-in-smart-responsive-nanomedicines-to-target-drugs-for-cancer-therapy/)**  
   Institution not stated · Netherlands · Salaried post
 
 ### Funded doctoral routes closing within 21 days
@@ -36,39 +34,57 @@
   Lunds universitet · Sweden · closes 2026-12-20 · Salaried post
 - **[Doktorand](https://lu.varbi.com/se/what:job/jobID:996121/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2026-12-22 · Salaried post
+- **[Doktorand inom området medicinsk psykologi](https://uu.varbi.com/se/what:job/jobID:992923/type:job/where:4/apply:1)**  
+  Uppsala universitet · Sweden · closes 2026-12-23 · Salaried post
 
-### 15 new, scoring 30 or above
+### 23 new, scoring 30 or above
 
-- **[Postdoctoral researcher in interventions to prevent mother-to-child transmission of HIV among young women in Tanzania](https://jobrxiv.org/?post_type=job_listing&p=163483)** (105) `LMIC/focus`  
-  Jobfront Academia · Tanzania · RSS:jobRxiv postdoc
-- **[Finance Coordinator – NIGERIA – M/F](https://ngojobsinafrica.com/job/finance-coordinator-nigeria-m-f-4/)** (95) `LMIC/focus`  
-  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
-- **[Prosthetics and Orthotics Project Officer, Dadaab](https://ngojobsinafrica.com/job/prosthetics-and-orthotics-project-officer-dadaab/)** (90) `LMIC/focus`  
-  Ngojobsinafrica · Kenya · RSS:NGO Jobs Africa Kenya
-- **[Senior Officer, Finance and Operations (EAII Advisors)](https://apply.workable.com/j/9739D2F62C)** (65) `LMIC/focus`  
+- **[Manager, Business Development Operations](https://livinggoods.applytojob.com/apply/GfSPpjExaA/Manager-Business-Development-Operations)** (78) `LMIC/focus`  
+  Living Goods · Kenya, Uganda, Burkina Faso · Page:Living Goods
+- **[Financial Analyst](https://lastmilehealth.applytojob.com/apply/kzSXpDZu4m/Financial-Analyst)** (68) `LMIC/focus`  
+  Last Mile Health · Ghana · Page:Last Mile Health
+- **[HIV Data Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Senegal-Any/HIV-Data-Officer_Requisition-2026201672)** (67) `LMIC/focus`  
+  FHI 360 · Senegal · Workday:FHI 360
+- **[Principal Data Scientist](https://jobrxiv.org/job/principal-data-scientist-44/)** (67) `LMIC/focus`  
+  Jobfront Industry · India · RSS:jobRxiv scientist
+- **[Senior Officer, Finance and Operations ( EAII Advisors )](https://apply.workable.com/j/8CA5235D73)** (65) `LMIC/focus`  
   Evidence Action · India · Workable:evidence-action
-- **[State Program Officer (EAII Advisors)](https://apply.workable.com/j/4B6FB52F42)** (65) `LMIC/focus`  
-  Evidence Action · India · Workable:evidence-action
-- **[Country Director – Malawi](https://ngojobsinafrica.com/job/country-director-malawi-27/)** (63) `LMIC/focus`  
-  Ngojobsinafrica · Malawi · RSS:NGO Jobs Africa Malawi
-- **[WAREHOUSING & DISTRIBUTION ADVISOR](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kinshasa-DRC/WAREHOUSING---DISTRIBUTION-ADVISOR_Requisition-2026201757)** (59) `LMIC/focus`  
-  FHI 360 · Congo, Dem. Rep. · Workday:FHI 360
-- **[GIS Officer- Charge( e) de systèmes d’information Geographique](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Bunia-DRC/GIS-Officer--Charge--e--de-systmes-d-information-Geographique_Requisition-2026201749)** (41) `LMIC`  
-  FHI 360 · Congo, Dem. Rep. · Workday:FHI 360
-- **[TECHNICAL DIRECTOR - IMPLEMENTATION](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Lubumbashi-DRC/TECHNICAL-DIRECTOR---IMPLEMENTATION_Requisition-2026201756)** (41) `LMIC`  
-  FHI 360 · Congo, Dem. Rep. · Workday:FHI 360
-- **[Principal Research Technician](https://jobrxiv.org/job/principal-research-technician-3/)** (40) `LMIC`  
-  Jobfront Academia · St. Lucia · RSS:jobRxiv research assistant
-- **[Assistant Professor in Dementia Epidemiology and Data Science](https://jobrxiv.org/job/assistant-professor-in-dementia-epidemiology-and-data-science/)** (37)  
-  Jobfront Academia · location not stated · RSS:jobRxiv faculty
-- **[DRC People Operations & Duty of Care Associate (Fixed-Term)](https://ngojobsinafrica.com/job/drc-people-operations-duty-of-care-associate-fixed-term/)** (37) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Zambia
-- **[Digital Systems Administrator](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Ukraine-Any/Digital-Systems-Administrator_Requisition-2026201540)** (34) `LMIC`  
-  FHI 360 · Ukraine · Workday:FHI 360
-- **[Archivist](https://ngojobsinafrica.com/job/archivist-6/)** (34) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Postdoctoral Researcher in Biostatistics](https://jobrxiv.org/job/postdoctoral-researcher-in-biostatistics/)** (31)  
+- **[Monitoring and Evaluation Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Katsina/Monitoring-and-Evaluation-Specialist_R5303)** (63) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Database Monitoring and Evaluation Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Database-Monitoring-and-Evaluation-Specialist_R5298)** (63) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Program Officer, Market Access-Primary Health Care/Hepatitis C](https://path.wd1.myworkdayjobs.com/External/job/India-New-Delhi-Country-Program-Office/Program-Officer--Market-Access-Primary-Health-Care-Hepatitis-C_JR2976)** (61) `LMIC/focus`  
+  PATH · India · Workday:PATH
+- **[Supply Chain Data Management Officer](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Niger-State/Supply-Chain-Data-Management-Officer_R5296)** (59) `LMIC/focus`  
+  Management Sciences for Health · Nigeria, Niger · Workday:Management Sciences for Health
+- **[Finance & Admin Assistant](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Niger-State/Finance---Admin-Assistant_R5281)** (59) `LMIC/focus`  
+  Management Sciences for Health · Nigeria, Niger · Workday:Management Sciences for Health
+- **[Supply Chain Management Systems (SCMS) Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Osun/Supply-Chain-Management-Systems--SCMS--Specialist_R5312)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Technical Advisor - PSM](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Technical-Advisor---PSM_R5300)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Finance & Admin Assistant](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Kano/Finance---Admin-Assistant_R5280)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Supply Chain Data Management Officer](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Kwara/Supply-Chain-Data-Management-Officer_R5295)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Human Resources Associate](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Human-Resources-Associate_R5297)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Senior Accountant II](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Accountant-II_R5301)** (47) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Research Fellow, Epidemiologist in Sleep & Physical Activity](https://jobrxiv.org/job/research-fellow-epidemiologist-in-sleep-physical-activity/)** (47)  
   Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[Driver](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Katsina/Driver_R5287)** (42) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Senior Lab Advisor](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Bunia-DRC/Senior-Lab-Advisor_Requisition-2026201480)** (41) `LMIC`  
+  FHI 360 · Congo, Dem. Rep. · Workday:FHI 360
+- **[QC Scientist (Protein)](https://jobrxiv.org/job/qc-scientist-protein/)** (40) `LMIC`  
+  Jobfront Industry · China · RSS:jobRxiv scientist
+- **[Research Fellow](https://jobrxiv.org/job/research-fellow-177/)** (39)  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[DRC People Operations & Duty of Care Associate (Fixed-Term)](https://ngojobsinafrica.com/job/drc-people-operations-duty-of-care-associate-fixed-term/)** (37) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
+- **[Phd position in development of novel trehalose based radiopharmaceuticals for in vivo tuberculosis detection with positron emis](https://www.academictransfer.com/en/jobs/366043/phd-position-in-development-of-novel-trehalose-based-radiopharmaceuticals-for-in-vivo-tuberculosis-detection-with-positron-emis/)** (34)  
+   · Netherlands · Sitemap:AcademicTransfer Netherlands
 
 ### Closing within 3 days
 
@@ -80,7 +96,7 @@
   Uppsala universitet · Sweden · closes 2026-12-04 · Sitemap:Varbi Uppsala University
 
 ---
-423 open positions on the board, 13 of the new ones LMIC-related. 21 fully funded doctoral routes on the PhD page.
+434 open positions on the board, 20 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
