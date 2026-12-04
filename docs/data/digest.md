@@ -3,13 +3,6 @@
 - **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 14 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
-### 2 new fully funded doctoral routes
-
-- **[Projectassistant in chemical engineering](https://lu.varbi.com/se/what:job/jobID:997031/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-17 · Salaried post
-- **[Lab Manager to the Eriksson Group: Clinical and Translational Melanoma Research](https://ki.varbi.com/en/what:job/jobID:997933/type:job/where:4/apply:1)**  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-24 · Salaried post
-
 ### Funded doctoral routes closing within 21 days
 
 - **[PhD Position in Health Economics with a Focus on Precision Diagnostics and Personalized Healthcare](https://uu.varbi.com/se/what:job/jobID:990639/type:job/where:4/apply:1)**  
@@ -37,44 +30,54 @@
 - **[Lab Manager to the Eriksson Group: Clinical and Translational Melanoma Research](https://ki.varbi.com/en/what:job/jobID:997933/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-24 · Salaried post
 
-### 18 new, scoring 30 or above
+### 23 new, scoring 30 or above
 
-- **[Postdoctoral Research Associate – Oncology](https://jobrxiv.org/job/postdoctoral-research-associate-oncology-13/)** (124) `LMIC/focus`  
-  Jobfront Academia · Kenya · RSS:jobRxiv postdoc
-- **[Postdoctoral researcher in interventions to prevent mother-to-child transmission of HIV among young women in Tanzania](https://jobrxiv.org/job/postdoctoral-researcher-in-interventions-to-prevent-mother-to-child-transmission-of-hiv-among-young-women-in-tanzania/)** (105) `LMIC/focus`  
-  Jobfront Academia · Tanzania · RSS:jobRxiv postdoc
-- **[Senior Finance Business Partner](https://livinggoods.applytojob.com/apply/xW2nYApAoS/Senior-Finance-Business-Partner)** (74) `LMIC/focus`  
-  Living Goods · Kenya, Burkina Faso, Uganda · Page:Living Goods
-- **[WATSAN BACK OFFICE SPECIALIST (BASED IN KENYA)](https://ngojobsinafrica.com/job/watsan-back-office-specialist-based-in-kenya/)** (66) `LMIC/focus`  
-  Ngojobsinafrica · Kenya · RSS:NGO Jobs Africa Kenya
-- **[Senior Technical Advisor (STA), Workforce Optimization, Dar Es Salaam](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Dar-es-Salaam-Tanzania/Senior-Technical-Advisor--STA---Workforce-Optimization--Dar-Es-Salaam_Requisition-2026201379-1)** (57) `LMIC/focus`  
-  FHI 360 · Tanzania · Workday:FHI 360
-- **[Assistant Professor in Climate Change and Health (EPH-DPH-2026-11)](https://jobs.lshtm.ac.uk/rss/click.aspx?ref=EPH-DPH-2026-11)** (50) `focus`  
-  Academic · United Kingdom · RSS:LSHTM epidemiology and population health
-- **[Senior Monitoring and Evaluation Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Senior-Monitoring-and-Evaluation-Officer_Requisition-2026201768)** (45) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Senior Monitoring and Evaluation Specialist](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Senior-Monitoring-and-Evaluation-Specialist_Requisition-2026201767)** (45) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Research Assistant/Associate [LKCMedicine]](https://jobrxiv.org/job/research-assistant-associate-lkcmedicine-17/)** (40)  
-  Jobfront Academia · Singapore, United Kingdom · RSS:jobRxiv research assistant
-- **[QC Scientist (Microbe)](https://jobrxiv.org/job/qc-scientist-microbe-2/)** (40) `LMIC`  
-  Jobfront Industry · China · RSS:jobRxiv scientist
-- **[Field Data Quality Coordinator](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Field-Data-Quality-Coordinator_Requisition-2026201770)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Senior Field Implementation Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Senior-Field-Implementation-Officer_Requisition-2026201771)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Technical Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Technical-Officer_Requisition-2026201769-1)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Senior Field Implementation Specialist](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Senior-Field-Implementation-Specialist_Requisition-2026201772)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[DRC People Operations & Duty of Care Associate (Fixed-Term)](https://ngojobsinafrica.com/job/drc-people-operations-duty-of-care-associate-fixed-term/)** (37) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Zambia
-- **[Oficial de Contabilidad & Finanzas](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Santo-Domingo-Dominican-Republic/Oficial-de-Contabilidad---Finanzas_Requisition-2026201766)** (34) `LMIC`  
-  FHI 360 · Dominican Republic · Workday:FHI 360
-- **[Program Manager](https://ngojobsinafrica.com/job/program-manager-166/)** (32) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Doctoral student (licentiate) in compound climate risks and adaptation](https://jobrxiv.org/job/doctoral-student-licentiate-in-compound-climate-risks-and-adaptation/)** (31)  
-  Jobfront Academia · location not stated · RSS:jobRxiv PhD
+- **[Regional Monitoring and Evaluation (M&E) Advisor](https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa/Regional-Monitoring-and-Evaluation--M-E--Advisor_R5341)** (65) `LMIC/focus`  
+  Management Sciences for Health · Ethiopia · Workday:Management Sciences for Health
+- **[Technical Director, Monitoring and Evaluation](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Technical-Director--Monitoring-and-Evaluation_R5331)** (63) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Project Director, Project Lead and Senior Technical Assistance Advisor to the CCSR, Delivery Unit](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979)** (59) `LMIC/focus`  
+  PATH · Congo, Dem. Rep. · Workday:PATH
+- **[Operations Assistant, Delivery Unit](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Operations-Assistant--Project-Delivery-Unit_JR2980)** (59) `LMIC/focus`  
+  PATH · Congo, Dem. Rep. · Workday:PATH
+- **[Program Associate, Delivery Unit](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Program-Associate--Delivery-Unit_JR2981)** (59) `LMIC/focus`  
+  PATH · Congo, Dem. Rep. · Workday:PATH
+- **[Supply Chain Management Systems (SCMS) Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Niger-State/Supply-Chain-Management-Systems--SCMS--Specialist_R5310)** (59) `LMIC/focus`  
+  Management Sciences for Health · Nigeria, Niger · Workday:Management Sciences for Health
+- **[iCCM/CHIPS Demand Creation Officer](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Adamawa/iCCM-CHIPS-Demand-Creation-Officer_R5350)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Finance & Admin. Officer](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Katsina/Finance---Admin-Officer_R5348)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Operations Specialist (50% LOE)](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Operations-Specialist--50--LOE-_R5347)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Program Management Associate](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Program-Management-Associate_R5346)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Compliance Officer I](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Compliance-Officer-I_R5340)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[IT Associate](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/IT-Associate_R5343)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Technical Officer, Case Management](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Osun/Technical-Officer--Case-Management_R5344)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Supply Chain Data Management Senior Advisor](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Supply-Chain-Data-Management-Senior-Advisor_R5338)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Senior Finance Manager](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Finance-Manager_R5335)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Project Manager](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Project-Manager_R5333)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Senior Human Resources Officer](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Human-Resources-Officer_R5332)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Senior Compliance Officer II](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Compliance-Officer-II_R5334)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[State Team Lead](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Adamawa/State-Team-Lead_R5316)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Technical Director, Procurement and Supply Chain Management](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Technical-Director--Procurement-and-Supply-Chain-Management_R5319)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Supply Chain Management Systems (SCMS) Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Delta/Supply-Chain-Management-Systems--SCMS--Specialist_R5305)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Finance Officer](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Finance-Officer_R5342)** (49) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Senior International Accountant, Global Accounting Operations](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Senior-International-Accountant--Senior-International-Accountant--Global-Accounting-Operations_JR2568)** (41) `LMIC/focus`  
+  PATH · Congo, Dem. Rep. · Workday:PATH
 
 ### Closing within 3 days
 
@@ -84,7 +87,7 @@
   Lunds universitet · Sweden · closes 2026-12-07 · Sitemap:Varbi Lund University
 
 ---
-438 open positions on the board, 16 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
+452 open positions on the board, 23 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
