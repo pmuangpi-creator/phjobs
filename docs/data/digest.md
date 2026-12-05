@@ -30,26 +30,10 @@
 - **[Lab Manager to the Eriksson Group: Clinical and Translational Melanoma Research](https://ki.varbi.com/en/what:job/jobID:997933/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-24 · Salaried post
 
-### 9 new, scoring 30 or above
+### 1 new, scoring 30 or above
 
-- **[CONSORTIUM PROJECT COORDINATOR](https://ngojobsinafrica.com/job/consortium-project-coordinator-3/)** (91) `LMIC/focus`  
-  Ngojobsinafrica · Kenya · RSS:NGO Jobs Africa Kenya
-- **[WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://ngojobsinafrica.com/job/wash-and-shelter-programme-development-manager-nigeria-maiduguri/)** (79) `LMIC/focus`  
-  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
-- **[Postdoctoral Molecular Epidemiologist](https://jobrxiv.org/job/postdoctoral-molecular-epidemiologist-2/)** (57) `LMIC`  
-  Jobfront Academia · United Kingdom, China · RSS:jobRxiv postdoc
-- **[Accountability Officer](https://ngojobsinafrica.com/job/accountability-officer-20/)** (48) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[QC Scientist (Microbe)](https://jobrxiv.org/job/qc-scientist-microbe/)** (40) `LMIC`  
-  Jobfront Industry · China · RSS:jobRxiv scientist
-- **[Executive Assistant to the President and CEO](https://job-boards.greenhouse.io/resolvetosavelives/jobs/5503254008)** (34) `focus`  
-  Resolvetosavelives · Remote - US · Greenhouse:resolvetosavelives
-- **[Sr. PV Clinical Scientist](https://jobrxiv.org/job/sr-pv-clinical-scientist/)** (34) `focus`  
-  Jobfront Industry · location not stated · RSS:jobRxiv scientist
-- **[Medical Doctor _Borno State](https://ngojobsinafrica.com/job/medical-doctor-_borno-state/)** (33) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Part Time Research Assistant OMS](https://jobrxiv.org/job/part-time-research-assistant-oms/)** (30)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
+- **[Research Associate – Translational Cancer Omics](https://jobrxiv.org/job/research-associate-translational-cancer-omics/)** (40) `focus`  
+  Jobfront Academia · Canada · RSS:jobRxiv research assistant
 
 ### Closing within 3 days
 
@@ -61,7 +45,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-08 · Sitemap:Varbi Karolinska Institutet
 
 ---
-449 open positions on the board, 8 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
+449 open positions on the board, 1 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 

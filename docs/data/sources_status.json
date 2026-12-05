@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T08:59:56+00:00",
-  "duration_seconds": 252.1,
-  "sources_ok": 45,
+  "generated_at": "2026-12-05T21:19:37+00:00",
+  "duration_seconds": 331.3,
+  "sources_ok": 46,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 388,
-    "unique_ids": 475,
-    "carried_over": 127,
-    "delisted_by_source": 32,
+    "fetched": 427,
+    "unique_ids": 488,
+    "carried_over": 101,
+    "delisted_by_source": 9,
     "expired_dropped": 0,
     "aged_out_no_deadline": 8,
-    "duplicates_collapsed": 18,
+    "duplicates_collapsed": 31,
     "published": 449,
-    "gate_rejected": 771,
+    "gate_rejected": 773,
     "lmic_duty_station": 148,
-    "lmic_focus": 182,
+    "lmic_focus": 183,
     "with_location": 296,
     "doctoral": {
       "routes": 39,
-      "fully_funded": 26,
+      "fully_funded": 25,
       "needs_home_affiliation": 0,
       "nationality_restricted": 0,
       "by_funding": {
-        "salaried": 26,
-        "unstated": 13
+        "salaried": 25,
+        "unstated": 14
       },
       "pinned": 26,
       "panel_warnings": [
@@ -37,11 +37,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 25
+    "digest_items": 17
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 14 failed, 1145 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 29 failed, 1171 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 5 postings",
     "greenhouse:resolvetosavelives": "ok: 2 postings",
@@ -82,7 +82,7 @@
     "rss:jobRxiv search global health": "disabled",
     "rss:jobRxiv search infectious disease": "disabled",
     "rss:jobRxiv search public health": "disabled",
-    "sitemap:AcademicTransfer Netherlands": "ok: 23 entries",
+    "sitemap:AcademicTransfer Netherlands": "ok: 24 entries",
     "sitemap:Varbi Karolinska Institutet": "ok: 63 entries",
     "sitemap:Varbi Linkoping University": "ok: 0 entries (sitemap valid, nothing posted)",
     "sitemap:Varbi Lund University": "ok: 128 entries",
@@ -93,7 +93,7 @@
     "workable:evidence-action": "ok: 65 postings",
     "workable:villagereach": "ok: 0 postings",
     "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
-    "workday:Management Sciences for Health": "error: 429 from https://msh.wd503.myworkdayjobs.com/wday/cxs/msh/External/jobs",
+    "workday:Management Sciences for Health": "ok: 40 postings",
     "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
