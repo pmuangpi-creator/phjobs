@@ -32,12 +32,12 @@
 
 ### 3 new, scoring 30 or above
 
-- **[Consultancy: Product and Supplier Landscape Analysis for an Integrated Child Survival Program in Northern Nigeria](https://ngojobsinafrica.com/job/consultancy-product-and-supplier-landscape-analysis-for-an-integrated-child-survival-program-in-northern-nigeria/)** (57) `LMIC/focus`  
-  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
-- **[Director, Clinical Scientist, Oncology](https://jobrxiv.org/job/director-clinical-scientist-oncology-4/)** (52) `focus`  
-  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
-- **[Senior Data Analyst (Paternity Cover)](https://jobrxiv.org/job/senior-data-analyst-paternity-cover/)** (50) `focus`  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
+- **[Research Associate/Research Fellow, Research Institute for Cancer Prevention, Screening and Early Detection [LKCMedicine]](https://jobrxiv.org/job/research-associate-research-fellow-research-institute-for-cancer-prevention-screening-and-early-detection-lkcmedicine-2/)** (66)  
+  Jobfront Academia · Singapore, United Kingdom · RSS:jobRxiv postdoc
+- **[Senior Research Fellow (Clinical Research in Traditional Chinese Medicine and Mental Health)](https://jobrxiv.org/job/senior-research-fellow-clinical-research-in-traditional-chinese-medicine-and-mental-health/)** (38)  
+  Jobfront Academia · Singapore · RSS:jobRxiv postdoc
+- **[Research Fellow [LKCMedicine]](https://jobrxiv.org/job/research-fellow-lkcmedicine-16/)** (37)  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
 
 ### Closing within 3 days
 
@@ -53,7 +53,7 @@
   Uppsala universitet · Sweden · closes 2026-12-09 · Sitemap:Varbi Uppsala University
 
 ---
-454 open positions on the board, 3 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
+452 open positions on the board, 0 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
