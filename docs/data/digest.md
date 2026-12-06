@@ -1,6 +1,6 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 13 days)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 12 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
 ### Funded doctoral routes closing within 21 days
@@ -30,10 +30,14 @@
 - **[Lab Manager to the Eriksson Group: Clinical and Translational Melanoma Research](https://ki.varbi.com/en/what:job/jobID:997933/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-24 · Salaried post
 
-### 1 new, scoring 30 or above
+### 3 new, scoring 30 or above
 
-- **[Research Associate – Translational Cancer Omics](https://jobrxiv.org/job/research-associate-translational-cancer-omics/)** (40) `focus`  
-  Jobfront Academia · Canada · RSS:jobRxiv research assistant
+- **[Consultancy: Product and Supplier Landscape Analysis for an Integrated Child Survival Program in Northern Nigeria](https://ngojobsinafrica.com/job/consultancy-product-and-supplier-landscape-analysis-for-an-integrated-child-survival-program-in-northern-nigeria/)** (57) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
+- **[Director, Clinical Scientist, Oncology](https://jobrxiv.org/job/director-clinical-scientist-oncology-4/)** (52) `focus`  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
+- **[Senior Data Analyst (Paternity Cover)](https://jobrxiv.org/job/senior-data-analyst-paternity-cover/)** (50) `focus`  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
 
 ### Closing within 3 days
 
@@ -43,9 +47,13 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-08 · Sitemap:Varbi Karolinska Institutet
 - **[Research Coordinator – climate and health](https://ki.varbi.com/se/what:job/jobID:989911/type:job/where:4/apply:1)** (61) `focus`  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-08 · Sitemap:Varbi Karolinska Institutet
+- **[Postdoctoral researcher in women’s mental health and psychiatric epidemiology](https://ki.varbi.com/se/what:job/jobID:992413/type:job/where:4/apply:1)** (51)  
+  Karolinska Institutet (KI) · Sweden · closes 2026-12-09 · Sitemap:Varbi Karolinska Institutet
+- **[Project Coordinator ReAct](https://uu.varbi.com/se/what:job/jobID:996007/type:job/where:4/apply:1)** (38) `focus`  
+  Uppsala universitet · Sweden · closes 2026-12-09 · Sitemap:Varbi Uppsala University
 
 ---
-449 open positions on the board, 1 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
+454 open positions on the board, 3 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
