@@ -1,6 +1,6 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 10 days)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 9 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
 ### Funded doctoral routes closing within 21 days
@@ -28,67 +28,33 @@
 - **[Lab Manager to the Eriksson Group: Clinical and Translational Melanoma Research](https://ki.varbi.com/en/what:job/jobID:997933/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-24 · Salaried post
 
-### 28 new, scoring 30 or above
+### 11 new, scoring 30 or above
 
-- **[Technical Coordinator](https://ngojobsinafrica.com/job/technical-coordinator-10/)** (118) `LMIC/focus`  
-  Ngojobsinafrica · South Sudan · RSS:NGO Jobs Africa South Sudan
-- **[Global External Affairs & Media Manager](https://livinggoods.applytojob.com/apply/wrpL1RG38O/Global-External-Affairs-Media-Manager)** (78) `LMIC/focus`  
-  Living Goods · United Kingdom, Kenya · Page:Living Goods
-- **[Epidemiology and Surveillance Advisor](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Rabat-Morocco/Epidemiology-and-Surveillance-Advisor_Requisition-2026201784)** (72) `LMIC/focus`  
-  FHI 360 · Morocco · Workday:FHI 360
-- **[Regional Communications Manager](https://livinggoods.applytojob.com/apply/WZM8faTE9e/Regional-Communications-Manager)** (72) `LMIC/focus`  
-  Living Goods · Kenya, Uganda, Burkina Faso · Page:Living Goods
-- **[Lead researcher Child Domestic Servitude in Ethiopia](https://ngojobsinafrica.com/job/lead-researcher-child-domestic-servitude-in-ethiopia/)** (70) `LMIC/focus`  
-  Ngojobsinafrica · Ethiopia · RSS:NGO Jobs Africa Ethiopia
-- **[Provincial Technical Officer II –Surveillance](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Quelimane-Mozambique/Provincial-Technical-Officer-II--Surveillance_Requisition-2026201787-1)** (65) `LMIC/focus`  
-  FHI 360 · Mozambique · Workday:FHI 360
-- **[Diagnostics Specialist, Supply Chain Management](https://path.wd1.myworkdayjobs.com/External/job/India-New-Delhi-Country-Program-Office/Diagnostics-Specialist--Supply-Chain-Management_JR2984)** (61) `LMIC/focus`  
-  PATH · India · Workday:PATH
-- **[Program Associate, Technology Innovation, Digital Health AI and MedTech](https://path.wd1.myworkdayjobs.com/External/job/India-New-Delhi-Country-Program-Office/Program-Associate---Technology-Innovation_JR2069)** (61) `LMIC/focus`  
-  PATH · India · Workday:PATH
-- **[Regional MEL Officer – REACH Malaria Madagascar](https://path.wd1.myworkdayjobs.com/External/job/Regional-MEL-Officer---REACH-Malaria-Madagascar_JR2490)** (59) `LMIC/focus`  
-  PATH · Madagascar · Workday:PATH
-- **[MEL Officer – REACH Malaria Madagascar](https://path.wd1.myworkdayjobs.com/External/job/MEL-Officer---REACH-Malaria-Madagascar_JR2489)** (59) `LMIC/focus`  
-  PATH · Madagascar · Workday:PATH
-- **[Responsable technique régional(e) en nutrition – REACH Malaria Madagascar](https://path.wd1.myworkdayjobs.com/External/job/Responsable-technique-rgional-e--en-nutrition---REACH-Malaria-Madagascar_JR2487)** (59) `LMIC/focus`  
-  PATH · Madagascar · Workday:PATH
-- **[Regional Clinical Officer 3, REACH Malaria](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer-3--REACH-Malaria_JR2083)** (59) `LMIC/focus`  
-  PATH · Ethiopia · Workday:PATH
-- **[Regional Clinical Officer, REACH Malaria](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer--REACH-Malaria_JR2082)** (59) `LMIC/focus`  
-  PATH · Ethiopia · Workday:PATH
-- **[Project Director](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Project-Director_R5336)** (57) `LMIC/focus`  
-  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
-- **[Finance & Admin. Associate](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Osun/Finance---Admin-Associate_R5351)** (57) `LMIC/focus`  
-  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
-- **[Technical Manager, Malaria Prevention](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Technical-Manager--Malaria-Prevention_R5354)** (57) `LMIC/focus`  
-  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
-- **[Operations Associate](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Operations-Associate_R5356)** (57) `LMIC/focus`  
-  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
-- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
-  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Nigeria
-- **[Finance Officer](https://path.wd1.myworkdayjobs.com/External/job/Zambia-Lusaka-Country-Program-Office/Finance-Officer_JR2986)** (49) `LMIC/focus`  
-  PATH · Zambia · Workday:PATH
-- **[Global Communications, Campaigns Manager (Policy)](https://livinggoods.applytojob.com/apply/REOkukVWvP/Global-Communications-Campaigns-Manager-Policy)** (47) `focus`  
-  Living Goods · United Kingdom · Page:Living Goods
-- **[(Sr) Medical Scientist](https://jobrxiv.org/job/sr-medical-scientist-2/)** (45) `LMIC`  
-  Jobfront Industry · China · RSS:jobRxiv scientist
-- **[Senior Monitoring, Evaluation, and Learning (MEL) Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Hanoi-Vietnam/Senior-Monitoring--Evaluation--and-Learning--MEL--Officer_Requisition-2026201518)** (44) `LMIC`  
-  FHI 360 · Viet Nam · Workday:FHI 360
-- **[Driver , AFGHS Project -PATH](https://path.wd1.myworkdayjobs.com/External/job/Zambia-Chipata-Sub-Office/Driver---AFGHS-Project--PATH_JR2985-1)** (42) `LMIC/focus`  
-  PATH · Zambia · Workday:PATH
-- **[Psychosocial Counsellor Intern](https://ngojobsinafrica.com/job/psychosocial-counsellor-intern-2/)** (41) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Kenya
-- **[District Coordinator - Maros](https://path.wd1.myworkdayjobs.com/External/job/Indonesia-Jakarta-Country-Program-Office/District-Coordinator---Maros_JR2466)** (39) `LMIC`  
-  PATH · Indonesia · Workday:PATH
-
-_and 3 more on the board._
+- **[Senior TB Laboratory Advisor](https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa/Senior-TB-Laboratory-Advisor_R5222)** (69) `LMIC/focus`  
+  Management Sciences for Health · Ethiopia · Workday:Management Sciences for Health
+- **[Senior Data Analyst](https://msh.wd503.myworkdayjobs.com/External/job/Cameroon-Yaounde/Senior-Data-Analyst_R5158)** (63) `LMIC/focus`  
+  Management Sciences for Health · Cameroon · Workday:Management Sciences for Health
+- **[Postdoctoral Researcher in Neuroepidemiology](https://ki.varbi.com/se/what:job/jobID:999709/type:job/where:4/apply:1)** (42)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-08 · Sitemap:Varbi Karolinska Institutet
+- **[Research Fellow or Assistant Professor (EPH-EPED-2026-08)](https://jobs.lshtm.ac.uk/rss/click.aspx?ref=EPH-EPED-2026-08)** (42) `focus`  
+  Academic · United Kingdom · RSS:LSHTM epidemiology and population health
+- **[Senior Advisor, Talent Acquisition & Workforce Strategy](https://job-boards.greenhouse.io/resolvetosavelives/jobs/5505971008)** (39) `focus`  
+  Resolvetosavelives · Remote - US · Greenhouse:resolvetosavelives
+- **[Principal Scientist Biostatistics](https://jobrxiv.org/job/principal-scientist-biostatistics-14/)** (38)  
+  Jobfront Industry · Switzerland, Belgium, United Kingdom · RSS:jobRxiv scientist
+- **[Recruitment Officer](https://job-boards.greenhouse.io/resolvetosavelives/jobs/5505925008)** (34) `focus`  
+  Resolvetosavelives · Remote - US · Greenhouse:resolvetosavelives
+- **[Technical Advisor, Supply Chain Management](https://msh.wd503.myworkdayjobs.com/External/job/Ukraine-Kyiv/Technical-Advisor--Supply-Chain-Management_R5174)** (34) `LMIC`  
+  Management Sciences for Health · Ukraine · Workday:Management Sciences for Health
+- **[Principal Scientist, Data Science](https://jobrxiv.org/job/principal-scientist-data-science-3/)** (30)  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
+- **[Principal scientist, Medicinal Chemistry](https://jobrxiv.org/job/principal-scientist-medicinal-chemistry-9/)** (30)  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
+- **[Principal Scientist, Chemoproteomics](https://jobrxiv.org/job/principal-scientist-chemoproteomics/)** (30)  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
-- **[Postdoctoral Researcher in Clinical Epidemiology, focusing on Emergency Medicine](https://ki.varbi.com/se/what:job/jobID:990765/type:job/where:4/apply:1)** (62) `focus`  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-08 · Sitemap:Varbi Karolinska Institutet
-- **[Research Coordinator – climate and health](https://ki.varbi.com/se/what:job/jobID:989911/type:job/where:4/apply:1)** (61) `focus`  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-08 · Sitemap:Varbi Karolinska Institutet
 - **[Postdoctoral researcher in women’s mental health and psychiatric epidemiology](https://ki.varbi.com/se/what:job/jobID:992413/type:job/where:4/apply:1)** (51)  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-09 · Sitemap:Varbi Karolinska Institutet
 - **[Project Coordinator ReAct](https://uu.varbi.com/se/what:job/jobID:996007/type:job/where:4/apply:1)** (38) `focus`  
@@ -101,7 +67,7 @@ _and 3 more on the board._
   Karolinska Institutet (KI) · Sweden · closes 2026-12-11 · Sitemap:Varbi Karolinska Institutet
 
 ---
-455 open positions on the board, 25 of the new ones LMIC-related. 24 fully funded doctoral routes on the PhD page.
+456 open positions on the board, 6 of the new ones LMIC-related. 24 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
