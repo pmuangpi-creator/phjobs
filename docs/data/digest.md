@@ -1,17 +1,10 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 7 days)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 6 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
-
-### 1 new fully funded doctoral route
-
-- **[Cancer bioinformatician in translational lung cancer proteomics research](https://ki.varbi.com/en/what:job/jobID:1000838/type:job/where:4/apply:1)**  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Salaried post
 
 ### Funded doctoral routes closing within 21 days
 
-- **[PhD student in Computational Science with focus on Simulation-based inference and Epidemiological Modeling](https://uu.varbi.com/se/what:job/jobID:989360/type:job/where:4/apply:1)**  
-  Uppsala universitet · Sweden · closes 2026-12-11 · Salaried post
 - **[Doktorand i medicinsk vetenskap](https://umu.varbi.com/se/what:job/jobID:995537/type:job/where:4/apply:1)**  
   Umeå universitet · Sweden · closes 2026-12-14 · Salaried post
 - **[Projectassistant in chemical engineering](https://lu.varbi.com/se/what:job/jobID:997031/type:job/where:4/apply:1)**  
@@ -33,32 +26,32 @@
 - **[Cancer bioinformatician in translational lung cancer proteomics research](https://ki.varbi.com/en/what:job/jobID:1000838/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Salaried post
 
-### 6 new, scoring 30 or above
+### 7 new, scoring 30 or above
 
-- **[Postdoctoral Researcher in Neuroepidemiology](https://jobrxiv.org/job/postdoctoral-researcher-in-neuroepidemiology-2/)** (42)  
-  Jobfront Academia · Sweden · RSS:jobRxiv postdoc
-- **[Postdoctoral Researcher in Human Genetics of Liver and Cardiometabolic Diseases](https://ki.varbi.com/se/what:job/jobID:998355/type:job/where:4/apply:1)** (34)  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Sitemap:Varbi Karolinska Institutet
-- **[Senior Campaigns Coordinator - ONE Youth Ambassadors Sweden](https://job-boards.greenhouse.io/onecampaign/jobs/6288455004)** (34) `focus`  
-  Onecampaign · Sweden · Greenhouse:onecampaign
-- **[Technical Officer, Pharmaceutical Financing](https://msh.wd503.myworkdayjobs.com/External/job/Ukraine-Kyiv/Technical-Officer--Pharmaceutical-Financing_R5207)** (34) `LMIC`  
-  Management Sciences for Health · Ukraine · Workday:Management Sciences for Health
-- **[Technical Officer, Pharmaceutical Governance](https://msh.wd503.myworkdayjobs.com/External/job/Ukraine-Kyiv/Technical-Officer--Pharmaceutical-Governance_R5208)** (34) `LMIC`  
-  Management Sciences for Health · Ukraine · Workday:Management Sciences for Health
-- **[Researcher in health economics](https://uu.varbi.com/se/what:job/jobID:999737/type:job/where:4/apply:1)** (32)  
-  Uppsala universitet · Sweden · closes 2026-12-28 · Sitemap:Varbi Uppsala University
+- **[Postdoctoral Research Associate – Oncology](https://jobrxiv.org/job/postdoctoral-research-associate-oncology-13/)** (124) `LMIC/focus`  
+  Jobfront Academia · Kenya · RSS:jobRxiv research assistant
+- **[WATSAN BACK OFFICE SPECIALIST (BASED IN KENYA)](https://ngojobsinafrica.com/job/watsan-back-office-specialist-based-in-kenya/)** (66) `LMIC/focus`  
+  Ngojobsinafrica · Kenya · RSS:NGO Jobs Africa Kenya
+- **[Uganda Country Team Lead](https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Uganda-Country-Team-Lead_R5362)** (59) `LMIC/focus`  
+  Management Sciences for Health · Uganda · Workday:Management Sciences for Health
+- **[Associate Principal Scientist I](https://jobrxiv.org/job/associate-principal-scientist-i-3/)** (48) `LMIC`  
+  Jobfront Industry · China · RSS:jobRxiv scientist
+- **[Associate Director/Principle Scientist, China Translational Medicine](https://jobrxiv.org/job/associate-director-principle-scientist-china-translational-medicine/)** (40) `LMIC`  
+  Jobfront Industry · China · RSS:jobRxiv scientist
+- **[Principal Scientist, Parenteral ExM MS&T](https://jobrxiv.org/job/principal-scientist-parenteral-exm-mst-2/)** (34) `focus`  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
+- **[Principal Data Scientist](https://jobrxiv.org/job/principal-data-scientist-45/)** (30)  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
-- **[Assistant researcher to Social medicine and Global health](https://lu.varbi.com/se/what:job/jobID:992958/type:job/where:4/apply:1)** (54) `focus`  
-  Lunds universitet · Sweden · closes 2026-12-11 · Sitemap:Varbi Lund University
-- **[Senior Lecturer of Toxicology](https://ki.varbi.com/se/what:job/jobID:968825/type:job/where:4/apply:1)** (37)  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-11 · Sitemap:Varbi Karolinska Institutet
 - **[Research assistant in protein biochemistry and neurodegeneration](https://ki.varbi.com/se/what:job/jobID:983232/type:job/where:4/apply:1)** (33)  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-14 · Sitemap:Varbi Karolinska Institutet
+- **[Postdoctoral Researcher in Defence-Related Medicine](https://ki.varbi.com/se/what:job/jobID:992654/type:job/where:4/apply:1)** (30)  
+  Karolinska Institutet (KI) · Sweden · closes 2026-12-15 · Sitemap:Varbi Karolinska Institutet
 
 ---
-459 open positions on the board, 3 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
+432 open positions on the board, 6 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
