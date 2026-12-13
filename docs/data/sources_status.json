@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-12T10:08:47+00:00",
-  "duration_seconds": 300.5,
+  "generated_at": "2026-12-13T05:13:46+00:00",
+  "duration_seconds": 292.4,
   "sources_ok": 40,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 399,
-    "unique_ids": 451,
-    "carried_over": 81,
-    "delisted_by_source": 28,
+    "fetched": 388,
+    "unique_ids": 460,
+    "carried_over": 99,
+    "delisted_by_source": 11,
     "expired_dropped": 0,
-    "aged_out_no_deadline": 10,
-    "duplicates_collapsed": 9,
-    "published": 432,
-    "gate_rejected": 798,
-    "lmic_duty_station": 110,
-    "lmic_focus": 144,
-    "with_location": 278,
+    "aged_out_no_deadline": 17,
+    "duplicates_collapsed": 7,
+    "published": 436,
+    "gate_rejected": 800,
+    "lmic_duty_station": 109,
+    "lmic_focus": 145,
+    "with_location": 283,
     "doctoral": {
       "routes": 38,
       "fully_funded": 25,
@@ -37,11 +37,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 20
+    "digest_items": 17
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 16 failed, 1181 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 15 failed, 1173 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 5 postings",
     "greenhouse:resolvetosavelives": "ok: 1 postings",
@@ -56,7 +56,7 @@
     "page:Living Goods": "ok: 7 candidate links",
     "page:OUCRU": "ok: 2 candidate links",
     "page:icddr,b": "ok: 1 candidate links",
-    "rss:KEMRI-Wellcome": "error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "rss:KEMRI-Wellcome": "ok: 10 entries",
     "rss:LSHTM MRC The Gambia": "error: 403 Client Error: Forbidden for url: https://jobs.lshtm.ac.uk/RSS/rss.aspx?cat=267&type=6",
     "rss:LSHTM MRC Uganda": "error: 403 Client Error: Forbidden for url: https://jobs.lshtm.ac.uk/RSS/rss.aspx?cat=268&type=6",
     "rss:LSHTM all vacancies": "error: 403 Client Error: Forbidden for url: https://jobs.lshtm.ac.uk/RSS/rss.aspx",
@@ -72,7 +72,7 @@
     "rss:NGO Jobs Africa Uganda": "ok: 10 entries",
     "rss:NGO Jobs Africa Zambia": "ok: 9 entries",
     "rss:University of Leeds": "ok: 43 entries",
-    "rss:University of Southampton": "ok: 36 entries",
+    "rss:University of Southampton": "ok: 35 entries",
     "rss:jobRxiv PhD": "ok: 100 entries",
     "rss:jobRxiv faculty": "ok: 100 entries",
     "rss:jobRxiv postdoc": "ok: 100 entries",
@@ -93,7 +93,7 @@
     "workable:evidence-action": "ok: 62 postings",
     "workable:villagereach": "ok: 0 postings",
     "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
-    "workday:Management Sciences for Health": "ok: 18 postings",
+    "workday:Management Sciences for Health": "error: 429 from https://msh.wd503.myworkdayjobs.com/wday/cxs/msh/External/jobs",
     "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
