@@ -28,12 +28,12 @@
 
 ### 3 new, scoring 30 or above
 
-- **[Research Associate/Research Fellow, Research Institute for Cancer Prevention, Screening and Early Detection [LKCMedicine]](https://jobrxiv.org/job/research-associate-research-fellow-research-institute-for-cancer-prevention-screening-and-early-detection-lkcmedicine-2/)** (66)  
-  Jobfront Academia · Singapore, United Kingdom · RSS:jobRxiv research assistant
-- **[FirstLight Project Scientist (m/f/d) | Pulsar Astronomy](https://jobrxiv.org/job/firstlight-project-scientist-m-f-d-pulsar-astronomy/)** (58) `LMIC`  
-  Jobfront Academia · Germany, Chile, South Africa · RSS:jobRxiv scientist
-- **[Laboratory Technician](https://jobrxiv.org/job/laboratory-technician-28/)** (40) `focus`  
-  Jobfront Academia · Canada · RSS:jobRxiv research assistant
+- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
+  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Ethiopia
+- **[Computational Postdoctoral Research Fellow (Tiffeau-Mayer Lab)](https://jobrxiv.org/job/computational-postdoctoral-research-fellow-tiffeau-mayer-lab/)** (32)  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
+- **[Laboratory Postdoctoral Research Fellow (Noursadeghi Lab)](https://jobrxiv.org/job/laboratory-postdoctoral-research-fellow-noursadeghi-lab/)** (32)  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
 
 ### Closing within 3 days
 
@@ -45,7 +45,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-16 · Sitemap:Varbi Karolinska Institutet
 
 ---
-436 open positions on the board, 2 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
+427 open positions on the board, 1 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
