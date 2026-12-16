@@ -1,16 +1,7 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 3 days)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 2 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
-
-### 3 new fully funded doctoral routes
-
-- **[Doctoral student in Biotechnology](https://lu.varbi.com/se/what:job/jobID:999226/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
-- **[PhD Position in Medical Imaging with a Focus on Cancer](https://uu.varbi.com/se/what:job/jobID:997090/type:job/where:4/apply:1)**  
-  Uppsala universitet · Sweden · closes 2027-01-12 · Salaried post
-- **[Two phd positions in quantitative genetics of infectious disease transmission](https://www.academictransfer.com/en/jobs/366415/two-phd-positions-in-quantitative-genetics-of-infectious-disease-transmission/)**  
-  Institution not stated · Netherlands · Salaried post
 
 ### Funded doctoral routes closing within 21 days
 
@@ -35,65 +26,43 @@
 - **[PhD position in Bayesian modelling of PET data](https://uu.varbi.com/se/what:job/jobID:991075/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-04 · Salaried post
 
-### 28 new, scoring 30 or above
+### 16 new, scoring 30 or above
 
-- **[Research Assistant in Economic Evaluation (PHP-GHD-2026-15)](https://jobs.lshtm.ac.uk/rss/click.aspx?ref=PHP-GHD-2026-15)** (77) `LMIC/focus`  
-  Academic · United Kingdom, Uganda, Rwanda · RSS:LSHTM public health and policy
-- **[Senior Field Assistant (Internal#162/2026).](https://career.icddrb.org/vacancy-preview/32320)** (73) `LMIC/focus`  
-  icddr,b · Bangladesh · Page:icddr,b
-- **[People & Culture Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Dhaka-Bangladesh/People---Culture-Officer_Requisition-2026201789)** (65) `LMIC/focus`  
-  FHI 360 · Bangladesh · Workday:FHI 360
-- **[Technical Advisor – Global Health Security (Outbreak Preparedness and Response)](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kampala-Uganda/Technical-Advisor---Global-Health-Security--Outbreak-Preparedness-and-Response-_Requisition-2026201797)** (63) `LMIC/focus`  
-  FHI 360 · Uganda · Workday:FHI 360
-- **[Response Preparedness and Outbreak Coordinator](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kampala-Uganda/Response-Preparedness-and-Outbreak-Coordinator_Requisition-2026201799)** (59) `LMIC/focus`  
-  FHI 360 · Uganda · Workday:FHI 360
-- **[Security and Fleet Manager](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Petion-Ville-Haiti/Security-and-Fleet-Manager_Requisition-2026201806)** (57) `LMIC/focus`  
-  FHI 360 · Haiti · Workday:FHI 360
-- **[STRIDES Technical Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Petion-Ville-Haiti/STRIDES-Technical-Officer_Requisition-2026201781)** (57) `LMIC/focus`  
-  FHI 360 · Haiti · Workday:FHI 360
-- **[Papua New Guinea Project Director, AFGHS - FHI 360](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Port-Moresby-Papua-New-Guinea/Papua-New-Guinea-Project-Director--AFGHS---FHI-360_Requisition-2026201743)** (57) `LMIC/focus`  
-  FHI 360 · Papua New Guinea · Workday:FHI 360
-- **[Haiti Project Director, STRIDES](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Haiti-Any/Haiti-Project-Director--STRIDES_Requisition-2026201773)** (57) `LMIC/focus`  
-  FHI 360 · Haiti · Workday:FHI 360
-- **[Clinical Specialist](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Clinical-Specialist_Requisition-2026201264)** (57) `LMIC/focus`  
-  FHI 360 · Ghana · Workday:FHI 360
-- **[Finance Intern](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Phnom-Penh-Cambodia/Finance-Intern_Requisition-2026201800)** (55) `LMIC/focus`  
-  FHI 360 · Cambodia · Workday:FHI 360
-- **[Postdoctoral Researcher in Implementation Research in Primary Health Care](https://jobrxiv.org/job/postdoctoral-researcher-in-implementation-research-in-primary-health-care/)** (50)  
-  Jobfront Academia · Sweden · RSS:jobRxiv postdoc
-- **[Grants Coordinator](https://ngojobsinafrica.com/job/grants-coordinator-58/)** (48) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa South Sudan
-- **[Up to two research assistant positions in Kidney Disease Epidemiology](https://ki.varbi.com/se/what:job/jobID:1002170/type:job/where:4/apply:1)** (44)  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-05 · Sitemap:Varbi Karolinska Institutet
-- **[Driver](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Tete-Mozambique/Driver_Requisition-2026201802)** (44) `LMIC/focus`  
-  FHI 360 · Mozambique · Workday:FHI 360
-- **[Postdoctoral positions in the ERC Advanced project HEALTH-WEALTH](https://uu.varbi.com/se/what:job/jobID:999475/type:job/where:4/apply:1)** (42) `focus`  
-  Uppsala universitet · Sweden · closes 2027-02-26 · Sitemap:Varbi Uppsala University
-- **[TECHNICAL DIRECTOR](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Bunia-DRC/TECHNICAL-DIRECTOR_Requisition-2026201752)** (41) `LMIC`  
-  FHI 360 · Congo, Dem. Rep. · Workday:FHI 360
-- **[Community Engagement Associate](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Community-Engagement-Associate_Requisition-2026201791)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Senior Community Engagement Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Senior-Community-Engagement-Officer_Requisition-2026201790-1)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Postdoctoral researcher on the role of the intestine in cardiometabolic disease](https://ki.varbi.com/se/what:job/jobID:1001628/type:job/where:4/apply:1)** (37)  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-05 · Sitemap:Varbi Karolinska Institutet
-- **[Doctoral student in Biotechnology](https://lu.varbi.com/se/what:job/jobID:999226/type:job/where:4/apply:1)** (37)  
-  Lunds universitet · Sweden · closes 2027-01-07 · Sitemap:Varbi Lund University
-- **[Campaigns Coordinator](https://job-boards.greenhouse.io/onecampaign/jobs/6291436004)** (36) `focus`  
-  Onecampaign · United Kingdom · Greenhouse:onecampaign
-- **[Policy and Advocacy Coordinator](https://job-boards.greenhouse.io/onecampaign/jobs/6291441004)** (36) `focus`  
-  Onecampaign · United Kingdom · Greenhouse:onecampaign
-- **[Public Engagement Manager](https://job-boards.greenhouse.io/onecampaign/jobs/6291160004)** (36) `focus`  
-  Onecampaign · United Kingdom · Greenhouse:onecampaign
-- **[Senior Program Officer, Global Health Security](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/USA-Remote-Any/Senior-Program-Officer--Global-Health-Security_Requisition-2026201780)** (34) `focus`  
-  FHI 360 · USA-Remote (Any) · Workday:FHI 360
-
-_and 3 more on the board._
+- **[Staff Scientist – Pathology & Immunology](https://jobrxiv.org/job/staff-scientist-pathology-immunology-6/)** (90) `LMIC/focus`  
+  Jobfront Academia · Bangladesh · RSS:jobRxiv scientist
+- **[NIGERIA – COUNTRY DIRECTOR (M/F) – ABUJA](https://ngojobsinafrica.com/job/nigeria-country-director-m-f-abuja-4/)** (65) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
+- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
+  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Ethiopia
+- **[Scientist, Protein Design](https://jobrxiv.org/job/scientist-protein-design-2/)** (53) `focus`  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
+- **[Mental Health and Psychosocial Support (MHPSS) Specialist(Roving)_Borno State](https://ngojobsinafrica.com/job/mental-health-and-psychosocial-support-mhpss-specialistroving_borno-state/)** (53) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
+- **[Deputy Director, Business Development](https://livinggoods.applytojob.com/apply/T0Udwh2Qhy/Deputy-Director-Business-Development)** (51) `focus`  
+  Living Goods · United Kingdom · Page:Living Goods
+- **[Family Health Navigator - 2025962](https://jobs.lever.co/wr/ffe1fad9-2ffb-4290-a8ef-1dbdf28d81e7)** (43) `focus`  
+  Wr · Israel · Lever:wr
+- **[PSS/Case management Team Leader_ Borno State](https://ngojobsinafrica.com/job/pss-case-management-team-leader_-borno-state/)** (43) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
+- **[Senior Finance Manager](https://job-boards.greenhouse.io/resolvetosavelives/jobs/5511388008)** (34) `focus`  
+  Resolvetosavelives · Remote - US · Greenhouse:resolvetosavelives
+- **[POSTDOCTORAL SCIENTIST](https://jobrxiv.org/job/postdoctoral-scientist-5/)** (34) `focus`  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[Internal Communications Advisor](https://ngojobsinafrica.com/job/internal-communications-advisor/)** (34) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Kenya
+- **[Senior Specialist – Bioinformatics (Global Customer Support-Molecular Labs)](https://jobrxiv.org/job/senior-specialist-bioinformatics-global-customer-support-molecular-labs-2/)** (33)  
+  Jobfront Industry · location not stated · RSS:jobRxiv research assistant
+- **[Research Assistant in AI for multimodal healthcare data](https://jobrxiv.org/job/research-assistant-in-ai-for-multimodal-healthcare-data/)** (33)  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
+- **[Community Outreach Worker_ Borno State](https://ngojobsinafrica.com/job/community-outreach-worker_-borno-state/)** (32) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
+- **[Senior Postdoctoral Research Assistant in Bioinformatics](https://jobrxiv.org/job/senior-postdoctoral-research-assistant-in-bioinformatics/)** (30)  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
+- **[Senior Postdoctoral Researcher in Application of AI for Medicine](https://jobrxiv.org/job/senior-postdoctoral-researcher-in-application-of-ai-for-medicine/)** (30)  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
 
 ### Closing within 3 days
 
-- **[Postdoctoral Researcher in Defence-Related Medicine](https://ki.varbi.com/se/what:job/jobID:992654/type:job/where:4/apply:1)** (30)  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-15 · Sitemap:Varbi Karolinska Institutet
 - **[Postdoctoral researcher in Computational Biology](https://ki.varbi.com/se/what:job/jobID:993987/type:job/where:4/apply:1)** (42)  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-16 · Sitemap:Varbi Karolinska Institutet
 - **[Assistant Professor in Dementia Epidemiology and Data Science](https://ki.varbi.com/se/what:job/jobID:982713/type:job/where:4/apply:1)** (43)  
@@ -108,7 +77,7 @@ _and 3 more on the board._
   Karolinska Institutet (KI) · Sweden · closes 2026-12-18 · Sitemap:Varbi Karolinska Institutet
 
 ---
-464 open positions on the board, 24 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+411 open positions on the board, 12 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
