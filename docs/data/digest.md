@@ -3,6 +3,15 @@
 - **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 2 days)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
+### 3 new fully funded doctoral routes
+
+- **[Doctoral student within information richness in biological tissue and how the brain networks draw advantage](https://lu.varbi.com/se/what:job/jobID:1000898/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-31 · Salaried post
+- **[Doctoral position in medical radiation physics](https://lu.varbi.com/se/what:job/jobID:1002113/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
+- **[Doctoral student in adipocyte biology](https://lu.varbi.com/se/what:job/jobID:1001111/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-06 · Salaried post
+
 ### Funded doctoral routes closing within 21 days
 
 - **[Projectassistant in chemical engineering](https://lu.varbi.com/se/what:job/jobID:997031/type:job/where:4/apply:1)**  
@@ -25,41 +34,27 @@
   Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Salaried post
 - **[PhD position in Bayesian modelling of PET data](https://uu.varbi.com/se/what:job/jobID:991075/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-04 · Salaried post
+- **[Doctoral student in adipocyte biology](https://lu.varbi.com/se/what:job/jobID:1001111/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-06 · Salaried post
 
-### 16 new, scoring 30 or above
+### 8 new, scoring 30 or above
 
-- **[Staff Scientist – Pathology & Immunology](https://jobrxiv.org/job/staff-scientist-pathology-immunology-6/)** (90) `LMIC/focus`  
-  Jobfront Academia · Bangladesh · RSS:jobRxiv scientist
-- **[NIGERIA – COUNTRY DIRECTOR (M/F) – ABUJA](https://ngojobsinafrica.com/job/nigeria-country-director-m-f-abuja-4/)** (65) `LMIC/focus`  
-  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
-- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
-  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Ethiopia
-- **[Scientist, Protein Design](https://jobrxiv.org/job/scientist-protein-design-2/)** (53) `focus`  
-  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
-- **[Mental Health and Psychosocial Support (MHPSS) Specialist(Roving)_Borno State](https://ngojobsinafrica.com/job/mental-health-and-psychosocial-support-mhpss-specialistroving_borno-state/)** (53) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Deputy Director, Business Development](https://livinggoods.applytojob.com/apply/T0Udwh2Qhy/Deputy-Director-Business-Development)** (51) `focus`  
-  Living Goods · United Kingdom · Page:Living Goods
-- **[Family Health Navigator - 2025962](https://jobs.lever.co/wr/ffe1fad9-2ffb-4290-a8ef-1dbdf28d81e7)** (43) `focus`  
-  Wr · Israel · Lever:wr
-- **[PSS/Case management Team Leader_ Borno State](https://ngojobsinafrica.com/job/pss-case-management-team-leader_-borno-state/)** (43) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Senior Finance Manager](https://job-boards.greenhouse.io/resolvetosavelives/jobs/5511388008)** (34) `focus`  
-  Resolvetosavelives · Remote - US · Greenhouse:resolvetosavelives
-- **[POSTDOCTORAL SCIENTIST](https://jobrxiv.org/job/postdoctoral-scientist-5/)** (34) `focus`  
+- **[Finance and Operations Manager](https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Finance-and-Operations-Manager_R5365)** (59) `LMIC/focus`  
+  Management Sciences for Health · Uganda · Workday:Management Sciences for Health
+- **[Operations Manager](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Operations-Manager_R5364)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Up to two research assistant positions in Kidney Disease Epidemiology](https://jobrxiv.org/job/up-to-two-research-assistant-positions-in-kidney-disease-epidemiology/)** (38)  
+  Jobfront Academia · location not stated · RSS:jobRxiv research assistant
+- **[PhD Studentship in public health funded by NIHR HPRU in BBSTIs – Understanding barriers faced by migrant populations when accessing HBV services](https://jobrxiv.org/job/phd-studentship-in-public-health-funded-by-nihr-hpru-in-bbstis-understanding-barriers-faced-by-migrant-populations-when-accessing-hbv-services/)** (36) `focus`  
+  Jobfront Academia · location not stated · RSS:jobRxiv PhD
+- **[Associate Process Scientist](https://jobrxiv.org/job/associate-process-scientist-2/)** (34) `focus`  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
+- **[Public Health and Clinical Data Science, Modeling, and Decision Analysis – Assistant, Associate, or Full Specialist](https://jobrxiv.org/job/public-health-and-clinical-data-science-modeling-and-decision-analysis-assistant-associate-or-full-specialist/)** (32)  
+  Jobfront Academia · location not stated · RSS:jobRxiv research assistant
+- **[Doctoral student in Biotechnology](https://jobrxiv.org/job/doctoral-student-in-biotechnology-2/)** (31)  
+  Jobfront Academia · location not stated · RSS:jobRxiv PhD
+- **[Postdoctoral researcher on the role of the intestine in cardiometabolic disease](https://jobrxiv.org/job/postdoctoral-researcher-on-the-role-of-the-intestine-in-cardiometabolic-disease/)** (31)  
   Jobfront Academia · location not stated · RSS:jobRxiv postdoc
-- **[Internal Communications Advisor](https://ngojobsinafrica.com/job/internal-communications-advisor/)** (34) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Kenya
-- **[Senior Specialist – Bioinformatics (Global Customer Support-Molecular Labs)](https://jobrxiv.org/job/senior-specialist-bioinformatics-global-customer-support-molecular-labs-2/)** (33)  
-  Jobfront Industry · location not stated · RSS:jobRxiv research assistant
-- **[Research Assistant in AI for multimodal healthcare data](https://jobrxiv.org/job/research-assistant-in-ai-for-multimodal-healthcare-data/)** (33)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
-- **[Community Outreach Worker_ Borno State](https://ngojobsinafrica.com/job/community-outreach-worker_-borno-state/)** (32) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Nigeria
-- **[Senior Postdoctoral Research Assistant in Bioinformatics](https://jobrxiv.org/job/senior-postdoctoral-research-assistant-in-bioinformatics/)** (30)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
-- **[Senior Postdoctoral Researcher in Application of AI for Medicine](https://jobrxiv.org/job/senior-postdoctoral-researcher-in-application-of-ai-for-medicine/)** (30)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
 
 ### Closing within 3 days
 
@@ -77,7 +72,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-18 · Sitemap:Varbi Karolinska Institutet
 
 ---
-411 open positions on the board, 12 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+417 open positions on the board, 4 of the new ones LMIC-related. 31 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
