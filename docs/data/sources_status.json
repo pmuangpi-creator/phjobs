@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17T18:30:50+00:00",
-  "duration_seconds": 762.1,
-  "sources_ok": 48,
+  "generated_at": "2026-12-17T22:50:08+00:00",
+  "duration_seconds": 409.2,
+  "sources_ok": 46,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 526,
-    "unique_ids": 517,
-    "carried_over": 38,
-    "delisted_by_source": 19,
+    "fetched": 457,
+    "unique_ids": 513,
+    "carried_over": 105,
+    "delisted_by_source": 9,
     "expired_dropped": 0,
     "aged_out_no_deadline": 14,
-    "duplicates_collapsed": 14,
+    "duplicates_collapsed": 10,
     "published": 489,
-    "gate_rejected": 865,
-    "lmic_duty_station": 119,
-    "lmic_focus": 153,
-    "with_location": 332,
+    "gate_rejected": 861,
+    "lmic_duty_station": 118,
+    "lmic_focus": 149,
+    "with_location": 331,
     "doctoral": {
-      "routes": 56,
+      "routes": 55,
       "fully_funded": 34,
       "needs_home_affiliation": 0,
       "nationality_restricted": 0,
       "by_funding": {
         "salaried": 32,
         "stipend": 2,
-        "unstated": 22
+        "unstated": 21
       },
       "pinned": 26,
       "panel_warnings": [
@@ -38,11 +38,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 68
+    "digest_items": 25
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 9 descriptions fetched, 71 failed, 1311 skipped",
+    "full-descriptions": "ok: 1 descriptions fetched, 17 failed, 1300 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 8 postings",
     "greenhouse:resolvetosavelives": "ok: 2 postings",
@@ -50,7 +50,7 @@
     "lever:wr": "ok: 46 postings",
     "page:APHRC": "disabled",
     "page:Aga Khan University": "ok: 2 candidate links",
-    "page:DevNetJobsIndia": "error: no links looked like vacancies (page may have changed, or needs a link_pattern)",
+    "page:DevNetJobsIndia": "error: HTTPSConnectionPool(host='www.devnetjobsindia.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.devnetjobsindia.org', port=443) at 0x738e039cad80>, 'Connection to www.devnetjobsindia.org timed out. (connect timeout=40)'))",
     "page:ICMR": "disabled",
     "page:Ifakara Health Institute": "ok: 7 candidate links",
     "page:Last Mile Health": "ok: 19 candidate links",
@@ -91,11 +91,11 @@
     "sitemap:Varbi Umea University": "ok: 50 entries",
     "sitemap:Varbi University of Gothenburg": "ok: 0 entries (sitemap valid, nothing posted)",
     "sitemap:Varbi Uppsala University": "ok: 136 entries",
-    "workable:evidence-action": "ok: 43 postings",
+    "workable:evidence-action": "ok: 42 postings",
     "workable:villagereach": "ok: 0 postings",
     "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
-    "workday:Management Sciences for Health": "ok: 15 postings",
-    "workday:PATH": "ok: 57 postings",
+    "workday:Management Sciences for Health": "error: 429 from https://msh.wd503.myworkdayjobs.com/wday/cxs/msh/External/jobs",
+    "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
 }
