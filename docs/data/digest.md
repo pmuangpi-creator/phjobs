@@ -1,12 +1,15 @@
 ### Your doctoral pipeline, next 21 days
 
-- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (in 1 day)  
+- **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (today)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
+
+### 1 new fully funded doctoral route
+
+- **[PhD position in Pediatrics](https://lu.varbi.com/se/what:job/jobID:1000277/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-08 · Salaried post
 
 ### Funded doctoral routes closing within 21 days
 
-- **[Projectassistant in chemical engineering](https://lu.varbi.com/se/what:job/jobID:997031/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-17 · Salaried post
 - **[Principal researcher in Global Emergency Care](https://ki.varbi.com/se/what:job/jobID:990017/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-18 · Salaried post
 - **[Doctoral position in Systematic Theology or in Global Christianity and Interreligious Relations, with a thematic focus on Political Theology in Pluralist Societies](https://lu.varbi.com/se/what:job/jobID:986946/type:job/where:4/apply:1)**  
@@ -29,26 +32,26 @@
   Uppsala universitet · Sweden · closes 2027-01-04 · Salaried post
 - **[Doctoral student in adipocyte biology](https://lu.varbi.com/se/what:job/jobID:1001111/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-06 · Salaried post
+- **[Doctoral student in Biotechnology](https://lu.varbi.com/se/what:job/jobID:999226/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
 
-### 5 new, scoring 30 or above
+### 6 new, scoring 30 or above
 
-- **[Senior Manager, MERL (Ethiopia)](https://lastmilehealth.applytojob.com/apply/ql1EykInvA/Senior-Manager-MERL-Ethiopia)** (105) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Baseline Study in BenaTsemay, Southern Ethiopia Region, Ethiopia](https://ngojobsinafrica.com/job/baseline-study-in-benatsemay-southern-ethiopia-region-ethiopia/)** (88) `LMIC/focus`  
-  Ngojobsinafrica · Ethiopia, Germany · RSS:NGO Jobs Africa Ethiopia
-- **[Computational Postdoctoral Research Fellow (Tiffeau-Mayer Lab)](https://jobrxiv.org/?post_type=job_listing&p=165107)** (32)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
-- **[Postdoctoral Position in Digestive Diseases –  Church Lab 2026-2027](https://jobrxiv.org/job/postdoctoral-position-in-digestive-diseases-church-lab-2026-2027-2/)** (31)  
-  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
-- **[Postdoctoral Researcher:  Multi-Omics and Statistical Genetics](https://jobrxiv.org/job/postdoctoral-researcher-multi-omics-and-statistical-genetics/)** (31)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
+- **[Director, Real-World Evidence Scientist / Epidemiologist, Pneumococcal Vaccines team  – Shanghai/Beijing/Wuahan](https://jobrxiv.org/job/director-real-world-evidence-scientist-epidemiologist-pneumococcal-vaccines-team-shanghai-beijing-wuahan/)** (60) `LMIC`  
+  Jobfront Industry · China · RSS:jobRxiv scientist
+- **[Scientist, Immune Repertoire Discovery](https://jobrxiv.org/job/scientist-immune-repertoire-discovery/)** (53) `focus`  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
+- **[Research Coordinator FTC PT](https://job-boards.greenhouse.io/onecampaign/jobs/6284999004)** (42) `focus`  
+  Onecampaign · Germany · Greenhouse:onecampaign
+- **[Associate Director, Global Real-World Evidence & Health Outcomes Research Scientist, Neisseria](https://jobrxiv.org/job/associate-director-global-real-world-evidence-health-outcomes-research-scientist-neisseria/)** (36)  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
+- **[Scientist/Senior Scientist, Oligonucleotide Synthesis and Bioconjugation](https://jobrxiv.org/job/scientist-senior-scientist-oligonucleotide-synthesis-and-bioconjugation/)** (30)  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
+- **[Principal Scientist, Oligonucleotide Synthesis and Bioconjugation](https://jobrxiv.org/job/principal-scientist-oligonucleotide-synthesis-and-bioconjugation/)** (30)  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
-- **[Assistant Professor in Dementia Epidemiology and Data Science](https://ki.varbi.com/se/what:job/jobID:982713/type:job/where:4/apply:1)** (43)  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-17 · Sitemap:Varbi Karolinska Institutet
-- **[Postdoc to the unit Clinical Memory Research](https://lu.varbi.com/se/what:job/jobID:995191/type:job/where:4/apply:1)** (32)  
-  Lunds universitet · Sweden · closes 2026-12-17 · Sitemap:Varbi Lund University
 - **[Postdoctoral researcher in interventions to prevent mother-to-child transmission of HIV among young women in Tanzania](https://ki.varbi.com/se/what:job/jobID:995285/type:job/where:4/apply:1)** (78) `focus`  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-18 · Sitemap:Varbi Karolinska Institutet
 - **[Assistant Professor of Public Health Epidemiology, with a focus on Health Inequalities and Harm Reduction](https://ki.varbi.com/se/what:job/jobID:987006/type:job/where:4/apply:1)** (47)  
@@ -61,7 +64,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-20 · Sitemap:Varbi Karolinska Institutet
 
 ---
-489 open positions on the board, 2 of the new ones LMIC-related. 34 fully funded doctoral routes on the PhD page.
+484 open positions on the board, 3 of the new ones LMIC-related. 34 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
