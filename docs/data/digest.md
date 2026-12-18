@@ -30,20 +30,22 @@
 - **[Doctoral student in Biotechnology](https://lu.varbi.com/se/what:job/jobID:999226/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
 
-### 6 new, scoring 30 or above
+### 7 new, scoring 30 or above
 
-- **[Machine Learning Engineer (Ethiopia)](https://lastmilehealth.applytojob.com/apply/6EPu6VET60/Machine-Learning-Engineer-Ethiopia)** (87) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Field Manager (Ethiopia)](https://lastmilehealth.applytojob.com/apply/XhmDoZqcHV/Field-Manager-Ethiopia)** (82) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Advisor Domestic Resource Mobilization and Budget Consultant (Ethiopia)](https://lastmilehealth.applytojob.com/apply/VPJv02gFER/Advisor-Domestic-Resource-Mobilization-And-Budget-Consultant-Ethiopia)** (82) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Compliance and Finance Advisor](https://ngojobsinafrica.com/job/compliance-and-finance-advisor/)** (77) `LMIC/focus`  
-  Ngojobsinafrica · Ethiopia · RSS:NGO Jobs Africa Ethiopia
-- **[Postdoctoral researcher in health economics for cancer screening and treatment](https://ki.varbi.com/se/what:job/jobID:1004284/type:job/where:4/apply:1)** (41)  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-08 · Sitemap:Varbi Karolinska Institutet
-- **[Germany Campaigns Manager - FTC](https://job-boards.greenhouse.io/onecampaign/jobs/4423789004)** (36) `focus`  
-  Onecampaign · Germany · Greenhouse:onecampaign
+- **[Baseline Assessment for FP for Men and Boys Engagement](https://ngojobsinafrica.com/job/baseline-assessment-for-fp-for-men-and-boys-engagement/)** (59) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria, Niger · RSS:NGO Jobs Africa Nigeria
+- **[Postdoctoral position in viral immunology at Lund University Virus Centre](https://jobrxiv.org/job/postdoctoral-position-in-viral-immunology-at-lund-university-virus-centre/)** (46)  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[PhD student in Historical Geology and Palaeontology](https://jobrxiv.org/job/phd-student-in-historical-geology-and-palaeontology/)** (44)  
+  Jobfront Academia · Sweden · RSS:jobRxiv PhD
+- **[Data Scientist](https://jobrxiv.org/job/data-scientist-152/)** (40) `focus`  
+  Jobfront Industry · Canada · RSS:jobRxiv scientist
+- **[PhD Studentship in public health funded by NIHR HPRU in BBSTIs – Understanding barriers faced by migrant populations when accessing HBV services](https://jobrxiv.org/job/phd-studentship-in-public-health-funded-by-nihr-hpru-in-bbstis-understanding-barriers-faced-by-migrant-populations-when-accessing-hbv-services/)** (36) `focus`  
+  Jobfront Academia · location not stated · RSS:jobRxiv PhD
+- **[Data Scientist](https://jobrxiv.org/job/data-scientist-153/)** (34) `focus`  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
+- **[Postdoctoral Researcher](https://jobrxiv.org/job/postdoctoral-researcher-22/)** (30)  
+  Jobfront Industry · United Kingdom · RSS:jobRxiv postdoc
 
 ### Closing within 3 days
 
@@ -59,7 +61,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-20 · Sitemap:Varbi Karolinska Institutet
 
 ---
-497 open positions on the board, 5 of the new ones LMIC-related. 34 fully funded doctoral routes on the PhD page.
+496 open positions on the board, 4 of the new ones LMIC-related. 34 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
