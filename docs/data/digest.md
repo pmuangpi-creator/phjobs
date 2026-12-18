@@ -3,11 +3,6 @@
 - **Implementation research route, supervisor-led** — Lead targets Sydney (Greg Fox), Burnet Institute via Monash (Myanmar Program), LSTM (Sally Theobald), closes 2026-12-18 (today)  
   Book IELTS Academic. Then send three emails with the implementation research statement attached: Greg Fox at Sydney (RTP International round for Research Periods 3-4 closes 18 December), Kyu Kyu Than at Burnet's Myanmar Program (Monash round 1 closes 28 February 2027), and Sally Theobald at LSTM (no studentship attached, so ask the funding question).
 
-### 1 new fully funded doctoral route
-
-- **[PhD position in Pediatrics](https://lu.varbi.com/se/what:job/jobID:1000277/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2027-01-08 · Salaried post
-
 ### Funded doctoral routes closing within 21 days
 
 - **[Principal researcher in Global Emergency Care](https://ki.varbi.com/se/what:job/jobID:990017/type:job/where:4/apply:1)**  
@@ -37,18 +32,18 @@
 
 ### 6 new, scoring 30 or above
 
-- **[Director, Real-World Evidence Scientist / Epidemiologist, Pneumococcal Vaccines team  – Shanghai/Beijing/Wuahan](https://jobrxiv.org/job/director-real-world-evidence-scientist-epidemiologist-pneumococcal-vaccines-team-shanghai-beijing-wuahan/)** (60) `LMIC`  
-  Jobfront Industry · China · RSS:jobRxiv scientist
-- **[Scientist, Immune Repertoire Discovery](https://jobrxiv.org/job/scientist-immune-repertoire-discovery/)** (53) `focus`  
-  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
-- **[Research Coordinator FTC PT](https://job-boards.greenhouse.io/onecampaign/jobs/6284999004)** (42) `focus`  
+- **[Machine Learning Engineer (Ethiopia)](https://lastmilehealth.applytojob.com/apply/6EPu6VET60/Machine-Learning-Engineer-Ethiopia)** (87) `LMIC/focus`  
+  Last Mile Health · Ethiopia · Page:Last Mile Health
+- **[Field Manager (Ethiopia)](https://lastmilehealth.applytojob.com/apply/XhmDoZqcHV/Field-Manager-Ethiopia)** (82) `LMIC/focus`  
+  Last Mile Health · Ethiopia · Page:Last Mile Health
+- **[Advisor Domestic Resource Mobilization and Budget Consultant (Ethiopia)](https://lastmilehealth.applytojob.com/apply/VPJv02gFER/Advisor-Domestic-Resource-Mobilization-And-Budget-Consultant-Ethiopia)** (82) `LMIC/focus`  
+  Last Mile Health · Ethiopia · Page:Last Mile Health
+- **[Compliance and Finance Advisor](https://ngojobsinafrica.com/job/compliance-and-finance-advisor/)** (77) `LMIC/focus`  
+  Ngojobsinafrica · Ethiopia · RSS:NGO Jobs Africa Ethiopia
+- **[Postdoctoral researcher in health economics for cancer screening and treatment](https://ki.varbi.com/se/what:job/jobID:1004284/type:job/where:4/apply:1)** (41)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-08 · Sitemap:Varbi Karolinska Institutet
+- **[Germany Campaigns Manager - FTC](https://job-boards.greenhouse.io/onecampaign/jobs/4423789004)** (36) `focus`  
   Onecampaign · Germany · Greenhouse:onecampaign
-- **[Associate Director, Global Real-World Evidence & Health Outcomes Research Scientist, Neisseria](https://jobrxiv.org/job/associate-director-global-real-world-evidence-health-outcomes-research-scientist-neisseria/)** (36)  
-  Jobfront Industry · location not stated · RSS:jobRxiv scientist
-- **[Scientist/Senior Scientist, Oligonucleotide Synthesis and Bioconjugation](https://jobrxiv.org/job/scientist-senior-scientist-oligonucleotide-synthesis-and-bioconjugation/)** (30)  
-  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
-- **[Principal Scientist, Oligonucleotide Synthesis and Bioconjugation](https://jobrxiv.org/job/principal-scientist-oligonucleotide-synthesis-and-bioconjugation/)** (30)  
-  Jobfront Industry · United Kingdom · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
@@ -64,7 +59,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-20 · Sitemap:Varbi Karolinska Institutet
 
 ---
-484 open positions on the board, 3 of the new ones LMIC-related. 34 fully funded doctoral routes on the PhD page.
+497 open positions on the board, 5 of the new ones LMIC-related. 34 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
