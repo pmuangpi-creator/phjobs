@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T13:09:04+00:00",
-  "duration_seconds": 310.6,
+  "generated_at": "2026-12-19T22:03:27+00:00",
+  "duration_seconds": 302.0,
   "sources_ok": 46,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 494,
-    "unique_ids": 513,
-    "carried_over": 70,
-    "delisted_by_source": 10,
+    "fetched": 476,
+    "unique_ids": 514,
+    "carried_over": 90,
+    "delisted_by_source": 9,
     "expired_dropped": 0,
     "aged_out_no_deadline": 9,
     "duplicates_collapsed": 11,
-    "published": 493,
-    "gate_rejected": 859,
-    "lmic_duty_station": 125,
-    "lmic_focus": 149,
-    "with_location": 327,
+    "published": 494,
+    "gate_rejected": 858,
+    "lmic_duty_station": 124,
+    "lmic_focus": 148,
+    "with_location": 328,
     "doctoral": {
       "routes": 56,
       "fully_funded": 33,
@@ -39,11 +39,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 22
+    "digest_items": 20
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 20 failed, 1333 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 17 failed, 1317 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 10 postings",
     "greenhouse:resolvetosavelives": "ok: 1 postings",
@@ -73,7 +73,7 @@
     "rss:NGO Jobs Africa Tanzania": "ok: 2 entries",
     "rss:NGO Jobs Africa Uganda": "ok: 10 entries",
     "rss:NGO Jobs Africa Zambia": "ok: 8 entries",
-    "rss:University of Leeds": "ok: 48 entries",
+    "rss:University of Leeds": "ok: 49 entries",
     "rss:University of Southampton": "ok: 39 entries",
     "rss:jobRxiv PhD": "ok: 100 entries",
     "rss:jobRxiv faculty": "ok: 100 entries",
