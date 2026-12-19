@@ -25,12 +25,22 @@
 - **[Doctoral position in medical radiation physics](https://lu.varbi.com/se/what:job/jobID:1002113/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
 
-### 2 new, scoring 30 or above
+### 7 new, scoring 30 or above
 
-- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
-  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Nigeria
-- **[Data Scientist](https://jobrxiv.org/job/data-scientist-151/)** (40) `focus`  
-  Jobfront Industry · Canada · RSS:jobRxiv scientist
+- **[Postdoctoral Researcher in Bioinformatics – The Y chromosome and piRNAs](https://jobrxiv.org/job/copenhagen-university-hospital-rigshospitalet-27778-postdoctoral-researcher-in-bioinformatics-the-y-chromosome-and-pirnas/)** (73) `LMIC`  
+  Kristian Almstrup · Denmark, Maldives · RSS:jobRxiv postdoc
+- **[Monitoring, Evaluation, Learning and Knowledge Management (MEL/KM) Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Monitoring--Evaluation--Learning-and-Knowledge-Management--MEL-KM--Specialist_R5368)** (59) `LMIC/focus`  
+  Management Sciences for Health · Uganda · Workday:Management Sciences for Health
+- **[Senior Procurement Specialist](https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Procurement-Specialist_R5367)** (57) `LMIC/focus`  
+  Management Sciences for Health · Nigeria · Workday:Management Sciences for Health
+- **[Accountant](https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Accountant_R5366)** (49) `LMIC/focus`  
+  Management Sciences for Health · Uganda · Workday:Management Sciences for Health
+- **[Postdoctoral Researcher with a focus on neurodevelopmental and neurodegenerative disorders](https://jobrxiv.org/job/postdoctoral-researcher-with-a-focus-on-neurodevelopmental-and-neurodegenerative-disorders/)** (36)  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[Postdoctoral researcher in health economics for cancer screening and treatment](https://jobrxiv.org/job/postdoctoral-researcher-in-health-economics-for-cancer-screening-and-treatment/)** (35)  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[Postdoctoral Researcher with a focus on neurodegenerative disorders and environmental science](https://jobrxiv.org/job/postdoctoral-researcher-with-a-focus-on-neurodegenerative-disorders-and-environmental-science/)** (31)  
+  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
 
 ### Closing within 3 days
 
@@ -42,7 +52,7 @@
   Uppsala universitet · Sweden · closes 2026-12-22 · Sitemap:Varbi Uppsala University
 
 ---
-483 open positions on the board, 2 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
+493 open positions on the board, 4 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
