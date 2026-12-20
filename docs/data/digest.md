@@ -27,8 +27,8 @@
 
 ### 1 new, scoring 30 or above
 
-- **[Lead Data Scientist, Cardiovascular and Renal Genetics](https://jobrxiv.org/job/lead-data-scientist-cardiovascular-and-renal-genetics/)** (39)  
-  Jobfront Industry · Denmark, United Kingdom · RSS:jobRxiv scientist
+- **[Lecturer (Teaching)](https://jobrxiv.org/job/lecturer-teaching-4/)** (30)  
+  Jobfront Academia · United Kingdom · RSS:jobRxiv faculty
 
 ### Closing within 3 days
 
@@ -42,7 +42,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-495 open positions on the board, 0 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
+496 open positions on the board, 0 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
