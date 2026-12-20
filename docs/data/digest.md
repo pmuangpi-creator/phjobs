@@ -25,18 +25,12 @@
 - **[Doctoral position in medical radiation physics](https://lu.varbi.com/se/what:job/jobID:1002113/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
 
-### 5 new, scoring 30 or above
+### 2 new, scoring 30 or above
 
-- **[Laboratory Technician](https://jobrxiv.org/?post_type=job_listing&p=164950)** (40) `focus`  
-  Jobfront Academia · Canada · RSS:jobRxiv research assistant
-- **[Research Fellow in Human Genetics & Data Science (Cardiovascular Disease)](https://jobrxiv.org/job/research-fellow-in-human-genetics-data-science-cardiovascular-disease/)** (39)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
-- **[Postdoctoral Research Fellow](https://jobrxiv.org/job/postdoctoral-research-fellow-71/)** (32)  
-  Jobfront Academia · Canada · RSS:jobRxiv postdoc
-- **[Senior Postdoctoral Research Assistant in Bioinformatics](https://jobrxiv.org/job/senior-postdoctoral-research-assistant-in-bioinformatics/)** (30)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
-- **[UCSF Program on Reproductive Health and the Environment (PRHE) – Director and Alison Carlson Endowed Professor](https://jobrxiv.org/job/ucsf-program-on-reproductive-health-and-the-environment-prhe-director-and-alison-carlson-endowed-professor/)** (30)  
-  Jobfront Academia · location not stated · RSS:jobRxiv faculty
+- **[Staff Scientist – Infectious Diseases](https://jobrxiv.org/job/staff-scientist-infectious-diseases-3/)** (44) `focus`  
+  Jobfront Academia · location not stated · RSS:jobRxiv scientist
+- **[Senior Scientist – Gastroenterology/Hepatology](https://jobrxiv.org/job/senior-scientist-gastroenterology-hepatology-2/)** (44) `focus`  
+  Jobfront Academia · location not stated · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
@@ -46,9 +40,11 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-20 · Sitemap:Varbi Karolinska Institutet
 - **[Postdoctoral researcher in language documentation and language description](https://uu.varbi.com/se/what:job/jobID:990787/type:job/where:4/apply:1)** (35)  
   Uppsala universitet · Sweden · closes 2026-12-22 · Sitemap:Varbi Uppsala University
+- **[Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses](https://ki.varbi.com/en/what:job/jobID:995327/type:job/where:4/apply:1)** (65) `focus`  
+  Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-494 open positions on the board, 1 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
+493 open positions on the board, 2 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
