@@ -25,12 +25,10 @@
 - **[Doctoral position in medical radiation physics](https://lu.varbi.com/se/what:job/jobID:1002113/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
 
-### 2 new, scoring 30 or above
+### 1 new, scoring 30 or above
 
-- **[Staff Scientist – Infectious Diseases](https://jobrxiv.org/job/staff-scientist-infectious-diseases-3/)** (44) `focus`  
-  Jobfront Academia · location not stated · RSS:jobRxiv scientist
-- **[Senior Scientist – Gastroenterology/Hepatology](https://jobrxiv.org/job/senior-scientist-gastroenterology-hepatology-2/)** (44) `focus`  
-  Jobfront Academia · location not stated · RSS:jobRxiv scientist
+- **[Lead Data Scientist, Cardiovascular and Renal Genetics](https://jobrxiv.org/job/lead-data-scientist-cardiovascular-and-renal-genetics/)** (39)  
+  Jobfront Industry · Denmark, United Kingdom · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
@@ -44,7 +42,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-493 open positions on the board, 2 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
+495 open positions on the board, 0 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 

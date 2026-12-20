@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-20T06:07:58+00:00",
-  "duration_seconds": 356.8,
+  "generated_at": "2026-12-20T13:16:44+00:00",
+  "duration_seconds": 391.2,
   "sources_ok": 45,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 457,
-    "unique_ids": 513,
-    "carried_over": 107,
-    "delisted_by_source": 4,
+    "fetched": 465,
+    "unique_ids": 515,
+    "carried_over": 91,
+    "delisted_by_source": 7,
     "expired_dropped": 0,
     "aged_out_no_deadline": 9,
     "duplicates_collapsed": 11,
-    "published": 493,
-    "gate_rejected": 857,
-    "lmic_duty_station": 124,
-    "lmic_focus": 150,
-    "with_location": 327,
+    "published": 495,
+    "gate_rejected": 817,
+    "lmic_duty_station": 123,
+    "lmic_focus": 149,
+    "with_location": 329,
     "doctoral": {
-      "routes": 56,
+      "routes": 57,
       "fully_funded": 33,
       "needs_home_affiliation": 0,
       "nationality_restricted": 0,
       "by_funding": {
         "salaried": 31,
         "stipend": 2,
-        "unstated": 23
+        "unstated": 24
       },
       "pinned": 26,
       "panel_warnings": [
@@ -39,11 +39,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 20
+    "digest_items": 19
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 17 failed, 1297 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 17 failed, 1265 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 10 postings",
     "greenhouse:resolvetosavelives": "ok: 1 postings",
@@ -58,7 +58,7 @@
     "page:Living Goods": "ok: 7 candidate links",
     "page:OUCRU": "ok: 2 candidate links",
     "page:icddr,b": "ok: 2 candidate links",
-    "rss:KEMRI-Wellcome": "error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "rss:KEMRI-Wellcome": "error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "rss:LSHTM MRC The Gambia": "ok: 0 entries (feed valid, nothing posted)",
     "rss:LSHTM MRC Uganda": "ok: 0 entries (feed valid, nothing posted)",
     "rss:LSHTM all vacancies": "ok: 14 entries",
@@ -73,7 +73,7 @@
     "rss:NGO Jobs Africa Tanzania": "ok: 2 entries",
     "rss:NGO Jobs Africa Uganda": "ok: 10 entries",
     "rss:NGO Jobs Africa Zambia": "ok: 8 entries",
-    "rss:University of Leeds": "ok: 49 entries",
+    "rss:University of Leeds": "error: HTTPSConnectionPool(host='jobs.leeds.ac.uk', port=443): Max retries exceeded with url: /RSS/rss.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.leeds.ac.uk', port=443) at 0x7f58ae544d70>, 'Connection to jobs.leeds.ac.uk timed out. (connect timeout=40)'))",
     "rss:University of Southampton": "ok: 39 entries",
     "rss:jobRxiv PhD": "ok: 100 entries",
     "rss:jobRxiv faculty": "ok: 100 entries",
@@ -95,7 +95,7 @@
     "workable:evidence-action": "ok: 43 postings",
     "workable:villagereach": "ok: 0 postings",
     "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
-    "workday:Management Sciences for Health": "error: 429 from https://msh.wd503.myworkdayjobs.com/wday/cxs/msh/External/jobs",
+    "workday:Management Sciences for Health": "ok: 17 postings",
     "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
