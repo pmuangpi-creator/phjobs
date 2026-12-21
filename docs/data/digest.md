@@ -25,30 +25,24 @@
 - **[Doctoral student in Food and Formulation Engineering](https://lu.varbi.com/se/what:job/jobID:999230/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-10 · Salaried post
 
-### 11 new, scoring 30 or above
+### 8 new, scoring 30 or above
 
-- **[Technical Officer II HIV](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Officer-II-HIV_Requisition-2026201816)** (69) `LMIC/focus`  
-  FHI 360 · Liberia · Workday:FHI 360
-- **[Technical Advisor i HIV](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Advisor-i-HIV_Requisition-2026201810)** (69) `LMIC/focus`  
-  FHI 360 · Liberia · Workday:FHI 360
-- **[Senior Regional TB Laboratory Advisor](https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa/Senior-Regional-TB-Laboratory-Advisor_R5363)** (69) `LMIC/focus`  
-  Management Sciences for Health · Ethiopia · Workday:Management Sciences for Health
-- **[Technical Advisor I GHS](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Advisor-I-GHS_Requisition-2026201817-1)** (59) `LMIC/focus`  
-  FHI 360 · Liberia · Workday:FHI 360
-- **[Technical Officer II MNCH](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Officer-II-MNCH_Requisition-2026201815)** (59) `LMIC/focus`  
-  FHI 360 · Liberia · Workday:FHI 360
-- **[Technical Advisor I MNCH](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Advisor-I-MNCH_Requisition-2026201814)** (59) `LMIC/focus`  
-  FHI 360 · Liberia · Workday:FHI 360
-- **[GHS Technical Advisor](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Rabat-Morocco/GHS-Technical-Advisor_Requisition-2026201835)** (57) `LMIC/focus`  
-  FHI 360 · Morocco · Workday:FHI 360
-- **[Driver Lindi](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Lindi-Tanzania/Driver-Lindi_Requisition-2026201732)** (42) `LMIC/focus`  
-  FHI 360 · Tanzania · Workday:FHI 360
-- **[Peer Navigator](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Peer-Navigator_Requisition-2026201825)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Case Manager](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Case-Manager_Requisition-2026201826)** (39) `LMIC`  
-  FHI 360 · Philippines · Workday:FHI 360
-- **[Procurement Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Almaty-Kazakhstan/Procurement-Officer_Requisition-2026201796)** (34) `LMIC`  
-  FHI 360 · Kazakhstan · Workday:FHI 360
+- **[Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://ngojobsinafrica.com/job/water-sanitation-and-hygiene-wash-technical-support-consultant/)** (95) `LMIC/focus`  
+  Ngojobsinafrica · Germany, Netherlands, Ethiopia · RSS:NGO Jobs Africa Ethiopia
+- **[Protection Coordinator – Nigeria](https://ngojobsinafrica.com/job/protection-coordinator-nigeria-11/)** (71) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
+- **[Laboratory Technician (1 post) – Kigoma Sep 21, 2026](https://ihi.or.tz/en/our-job-posts/job/355/details/)** (63) `LMIC/focus`  
+  Ifakara Health Institute · Tanzania · Page:Ifakara Health Institute
+- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
+  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Ethiopia
+- **[Risk and Compliance Officer](https://ngojobsinafrica.com/job/risk-and-compliance-officer-9/)** (44) `focus`  
+  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Kenya
+- **[Up to two research assistant positions in Kidney Disease Epidemiology](https://jobrxiv.org/job/up-to-two-research-assistant-positions-in-kidney-disease-epidemiology/)** (38)  
+  Jobfront Academia · location not stated · RSS:jobRxiv research assistant
+- **[Policy and Advocacy Manager, Sweden](https://job-boards.greenhouse.io/onecampaign/jobs/6297797004)** (34) `focus`  
+  Onecampaign · Sweden · Greenhouse:onecampaign
+- **[Tenure track assistant professor positions in Veterinary medicine](https://jobrxiv.org/job/tenure-track-assistant-professor-positions-in-veterinary-medicine/)** (34)  
+  Jobfront Academia · location not stated · RSS:jobRxiv faculty
 
 ### Closing within 3 days
 
@@ -58,7 +52,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-487 open positions on the board, 11 of the new ones LMIC-related. 30 fully funded doctoral routes on the PhD page.
+492 open positions on the board, 6 of the new ones LMIC-related. 30 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
