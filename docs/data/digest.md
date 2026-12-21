@@ -1,9 +1,5 @@
 ### Funded doctoral routes closing within 21 days
 
-- **[Doctoral position in Systematic Theology or in Global Christianity and Interreligious Relations, with a thematic focus on Political Theology in Pluralist Societies](https://lu.varbi.com/se/what:job/jobID:986946/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-20 · Salaried post
-- **[Doctoral Student in TAM metabolism](https://lu.varbi.com/se/what:job/jobID:995102/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-20 · Salaried post
 - **[Doktorand](https://lu.varbi.com/se/what:job/jobID:996121/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2026-12-22 · Salaried post
 - **[Doktorand inom området medicinsk psykologi](https://uu.varbi.com/se/what:job/jobID:992923/type:job/where:4/apply:1)**  
@@ -24,25 +20,45 @@
   Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
 - **[Doctoral position in medical radiation physics](https://lu.varbi.com/se/what:job/jobID:1002113/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-07 · Salaried post
+- **[PhD position in Pediatrics](https://lu.varbi.com/se/what:job/jobID:1000277/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-08 · Salaried post
+- **[Doctoral student in Food and Formulation Engineering](https://lu.varbi.com/se/what:job/jobID:999230/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-10 · Salaried post
 
-### 1 new, scoring 30 or above
+### 11 new, scoring 30 or above
 
-- **[Lecturer (Teaching)](https://jobrxiv.org/job/lecturer-teaching-4/)** (30)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv faculty
+- **[Technical Officer II HIV](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Officer-II-HIV_Requisition-2026201816)** (69) `LMIC/focus`  
+  FHI 360 · Liberia · Workday:FHI 360
+- **[Technical Advisor i HIV](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Advisor-i-HIV_Requisition-2026201810)** (69) `LMIC/focus`  
+  FHI 360 · Liberia · Workday:FHI 360
+- **[Senior Regional TB Laboratory Advisor](https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa/Senior-Regional-TB-Laboratory-Advisor_R5363)** (69) `LMIC/focus`  
+  Management Sciences for Health · Ethiopia · Workday:Management Sciences for Health
+- **[Technical Advisor I GHS](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Advisor-I-GHS_Requisition-2026201817-1)** (59) `LMIC/focus`  
+  FHI 360 · Liberia · Workday:FHI 360
+- **[Technical Officer II MNCH](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Officer-II-MNCH_Requisition-2026201815)** (59) `LMIC/focus`  
+  FHI 360 · Liberia · Workday:FHI 360
+- **[Technical Advisor I MNCH](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Monrovia-Liberia/Technical-Advisor-I-MNCH_Requisition-2026201814)** (59) `LMIC/focus`  
+  FHI 360 · Liberia · Workday:FHI 360
+- **[GHS Technical Advisor](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Rabat-Morocco/GHS-Technical-Advisor_Requisition-2026201835)** (57) `LMIC/focus`  
+  FHI 360 · Morocco · Workday:FHI 360
+- **[Driver Lindi](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Lindi-Tanzania/Driver-Lindi_Requisition-2026201732)** (42) `LMIC/focus`  
+  FHI 360 · Tanzania · Workday:FHI 360
+- **[Peer Navigator](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Peer-Navigator_Requisition-2026201825)** (39) `LMIC`  
+  FHI 360 · Philippines · Workday:FHI 360
+- **[Case Manager](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Manila-Philippines/Case-Manager_Requisition-2026201826)** (39) `LMIC`  
+  FHI 360 · Philippines · Workday:FHI 360
+- **[Procurement Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Almaty-Kazakhstan/Procurement-Officer_Requisition-2026201796)** (34) `LMIC`  
+  FHI 360 · Kazakhstan · Workday:FHI 360
 
 ### Closing within 3 days
 
-- **[Doctoral position in Systematic Theology or in Global Christianity and Interreligious Relations, with a thematic focus on Political Theology in Pluralist Societies](https://lu.varbi.com/se/what:job/jobID:986946/type:job/where:4/apply:1)** (54) `focus`  
-  Lunds universitet · Sweden · closes 2026-12-20 · Sitemap:Varbi Lund University
-- **[Postdoctoral Researcher in Biostatistics](https://ki.varbi.com/se/what:job/jobID:994940/type:job/where:4/apply:1)** (37)  
-  Karolinska Institutet (KI) · Sweden · closes 2026-12-20 · Sitemap:Varbi Karolinska Institutet
 - **[Postdoctoral researcher in language documentation and language description](https://uu.varbi.com/se/what:job/jobID:990787/type:job/where:4/apply:1)** (35)  
   Uppsala universitet · Sweden · closes 2026-12-22 · Sitemap:Varbi Uppsala University
 - **[Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses](https://ki.varbi.com/en/what:job/jobID:995327/type:job/where:4/apply:1)** (65) `focus`  
   Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-496 open positions on the board, 0 of the new ones LMIC-related. 33 fully funded doctoral routes on the PhD page.
+487 open positions on the board, 11 of the new ones LMIC-related. 30 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
