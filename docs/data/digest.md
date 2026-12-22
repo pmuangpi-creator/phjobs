@@ -25,24 +25,16 @@
 - **[Doctoral student in Food and Formulation Engineering](https://lu.varbi.com/se/what:job/jobID:999230/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-10 · Salaried post
 
-### 8 new, scoring 30 or above
+### 4 new, scoring 30 or above
 
-- **[Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://ngojobsinafrica.com/job/water-sanitation-and-hygiene-wash-technical-support-consultant/)** (95) `LMIC/focus`  
-  Ngojobsinafrica · Germany, Netherlands, Ethiopia · RSS:NGO Jobs Africa Ethiopia
-- **[Protection Coordinator – Nigeria](https://ngojobsinafrica.com/job/protection-coordinator-nigeria-11/)** (71) `LMIC/focus`  
-  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
-- **[Laboratory Technician (1 post) – Kigoma Sep 21, 2026](https://ihi.or.tz/en/our-job-posts/job/355/details/)** (63) `LMIC/focus`  
-  Ifakara Health Institute · Tanzania · Page:Ifakara Health Institute
-- **[Regional Deputy Director, Africa, Vision Access Program](https://ngojobsinafrica.com/job/regional-deputy-director-africa-vision-access-program/)** (55) `focus`  
-  Ngojobsinafrica · United States · RSS:NGO Jobs Africa Ethiopia
-- **[Risk and Compliance Officer](https://ngojobsinafrica.com/job/risk-and-compliance-officer-9/)** (44) `focus`  
-  Ngojobsinafrica · location not stated · RSS:NGO Jobs Africa Kenya
-- **[Up to two research assistant positions in Kidney Disease Epidemiology](https://jobrxiv.org/job/up-to-two-research-assistant-positions-in-kidney-disease-epidemiology/)** (38)  
-  Jobfront Academia · location not stated · RSS:jobRxiv research assistant
-- **[Policy and Advocacy Manager, Sweden](https://job-boards.greenhouse.io/onecampaign/jobs/6297797004)** (34) `focus`  
-  Onecampaign · Sweden · Greenhouse:onecampaign
-- **[Tenure track assistant professor positions in Veterinary medicine](https://jobrxiv.org/job/tenure-track-assistant-professor-positions-in-veterinary-medicine/)** (34)  
-  Jobfront Academia · location not stated · RSS:jobRxiv faculty
+- **[Research Officer (Internal#163/2026).](https://career.icddrb.org/vacancy-preview/32321)** (89) `LMIC/focus`  
+  icddr,b · Bangladesh · Page:icddr,b
+- **[PhD Scholarship for the Dynamics of the Aged Care Workforce and Implications for the Care Economy](https://jobrxiv.org/job/phd-scholarship-for-the-dynamics-of-the-aged-care-workforce-and-implications-for-the-care-economy/)** (36)  
+  Jobfront Academia · Australia · RSS:jobRxiv PhD
+- **[PhD Scholarship for Mental health burden and pathways to care in haematological malignancies](https://jobrxiv.org/job/phd-scholarship-for-mental-health-burden-and-pathways-to-care-in-haematological-malignancies/)** (35)  
+  Jobfront Academia · Australia · RSS:jobRxiv PhD
+- **[Postdoctoral studies in environmental pollutants as determinant of pathogenic Host-Microbiota niches in intestinal tissues (scholarship)](https://ki.varbi.com/en/what:job/jobID:1005108/type:job/where:4/apply:1)** (30)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-12 · Sitemap:Varbi Karolinska Institutet
 
 ### Closing within 3 days
 
@@ -52,7 +44,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-492 open positions on the board, 6 of the new ones LMIC-related. 30 fully funded doctoral routes on the PhD page.
+489 open positions on the board, 1 of the new ones LMIC-related. 30 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
