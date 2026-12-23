@@ -25,36 +25,22 @@
 - **[PhD position in Chemistry, with a specialization in Biophysical Chemistry](https://umu.varbi.com/se/what:job/jobID:997206/type:job/where:4/apply:1)**  
   Umeå universitet · Sweden · closes 2027-01-10 · Salaried post
 
-### 14 new, scoring 30 or above
+### 7 new, scoring 30 or above
 
-- **[Clinician Manager (Ethiopia)](https://lastmilehealth.applytojob.com/apply/SReRA6L3nB/Clinician-Manager-Ethiopia)** (82) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Grants Manager (Ethiopia)](https://lastmilehealth.applytojob.com/apply/jXZdgnXqwn/Grants-Manager-Ethiopia)** (82) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Senior Finance Manager (Ethiopia)](https://lastmilehealth.applytojob.com/apply/CQerT5BKdB/Senior-Finance-Manager-Ethiopia)** (82) `LMIC/focus`  
-  Last Mile Health · Ethiopia · Page:Last Mile Health
-- **[Senior Data Scientist – Measurement CoE](https://jobrxiv.org/job/senior-data-scientist-measurement-coe/)** (67) `LMIC/focus`  
-  Jobfront Industry · India · RSS:jobRxiv scientist
-- **[Senior Scientist (Scientific Innovation) – Anesthesiology](https://jobrxiv.org/job/senior-scientist-scientific-innovation-anesthesiology/)** (51)  
-  Jobfront Academia · location not stated · RSS:jobRxiv scientist
-- **[Applied Economist, Research Design and Measurement](https://apply.workable.com/j/660B01DAFA)** (46) `focus`  
-  Evidence Action · location not stated · Workable:evidence-action
-- **[Research Assistant in Sovereign Debt Restructuring](https://jobrxiv.org/job/research-assistant-in-sovereign-debt-restructuring/)** (46) `focus`  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
-- **[Novo Nordisk Postdoctoral Research Fellow](https://jobrxiv.org/job/novo-nordisk-postdoctoral-research-fellow/)** (42) `focus`  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
-- **[Chemistry Laboratory Technician](https://jobrxiv.org/job/chemistry-laboratory-technician-2/)** (42) `focus`  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv research assistant
-- **[Director, Cost-Effectiveness](https://apply.workable.com/j/1A78D6C62E)** (37) `focus`  
-  Evidence Action · location not stated · Workable:evidence-action
-- **[Faculty Positions in General Internal Medicine & Health Services Research 2026-2027](https://jobrxiv.org/job/faculty-positions-in-general-internal-medicine-health-services-research-2026-2027/)** (34)  
-  Jobfront Academia · location not stated · RSS:jobRxiv faculty
-- **[Postdoctoral Fellow](https://jobrxiv.org/job/postdoctoral-fellow-75/)** (32)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
-- **[Computational Postdoctoral Research Fellow (Tiffeau-Mayer Lab)](https://jobrxiv.org/job/computational-postdoctoral-research-fellow-tiffeau-mayer-lab-2/)** (32)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
-- **[Research Fellow (Statistical Methodologist)](https://jobrxiv.org/job/research-fellow-statistical-methodologist-2/)** (30) `focus`  
-  Jobfront Academia · location not stated · RSS:jobRxiv postdoc
+- **[Digital Health & Government Partnership Manager](https://livinggoods.applytojob.com/apply/FL1UjgIgCm/Digital-Health-Government-Partnership-Manager)** (70) `LMIC/focus`  
+  Living Goods · Burkina Faso · Page:Living Goods
+- **[Regional Digital Health Manager](https://livinggoods.applytojob.com/apply/QRildNcp1Q/Regional-Digital-Health-Manager)** (64) `LMIC/focus`  
+  Living Goods · Burkina Faso · Page:Living Goods
+- **[Expansion & Performance Management Lead](https://livinggoods.applytojob.com/apply/4ASTUqeOlz/Expansion-Performance-Management-Lead)** (59) `LMIC/focus`  
+  Living Goods · Burkina Faso · Page:Living Goods
+- **[Professor II / Associate Professor 20 % in Public Health and Epidemiology](https://jobrxiv.org/job/professor-ii-associate-professor-20-in-public-health-and-epidemiology/)** (53) `focus`  
+  Jobfront Academia · Norway · RSS:jobRxiv faculty
+- **[STAGE - Plaidoyer et Média](https://job-boards.greenhouse.io/onecampaign/jobs/5741412004)** (34) `focus`  
+  Onecampaign · France · Greenhouse:onecampaign
+- **[Research fellow](https://jobrxiv.org/job/research-fellow-190/)** (34)  
+  Jobfront Academia · Norway · RSS:jobRxiv postdoc
+- **[Senior Scientist, Immunology Discovery](https://jobrxiv.org/job/senior-scientist-immunology-discovery-4/)** (34) `focus`  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
@@ -62,7 +48,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2026-12-23 · Sitemap:Varbi Karolinska Institutet
 
 ---
-507 open positions on the board, 10 of the new ones LMIC-related. 29 fully funded doctoral routes on the PhD page.
+506 open positions on the board, 6 of the new ones LMIC-related. 29 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
