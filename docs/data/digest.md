@@ -27,27 +27,27 @@
 
 ### 9 new, scoring 30 or above
 
-- **[Technical Advisor - Surveillance & Data Analyst – Polio](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/New-Delhi-India/Technical-Advisor---Surveillance---Data-Analyst---Polio_Requisition-2026201867)** (73) `LMIC/focus`  
-  FHI 360 · India · Workday:FHI 360
-- **[Technical Officer Surveillance/M&E](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Vientiane-Laos/Technical-Officer-Surveillance-M-E_Requisition-2026201856)** (63) `LMIC/focus`  
-  FHI 360 · Lao PDR · Workday:FHI 360
-- **[Technical Director (Polio), India](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/New-Delhi-India/Technical-Director--Polio---India_Requisition-2026201866)** (61) `LMIC/focus`  
-  FHI 360 · India · Workday:FHI 360
-- **[Program Officer](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Port-Moresby-Papua-New-Guinea/Program-Officer_Requisition-2026201862-1)** (57) `LMIC/focus`  
-  FHI 360 · Papua New Guinea · Workday:FHI 360
-- **[Administrative Officer, Lao PDR](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Vientiane-Laos/Administrative-Officer--Lao-PDF_Requisition-2026201832)** (57) `LMIC/focus`  
-  FHI 360 · Lao PDR · Workday:FHI 360
-- **[Research Fellow](https://jobrxiv.org/job/research-fellow-192/)** (50)  
-  Jobfront Academia · United Kingdom, France, Germany · RSS:jobRxiv postdoc
-- **[Finance Officer, Lao PDR](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Vientiane-Laos/Finance-Officer--Lao-PDR_Requisition-2026201855)** (49) `LMIC/focus`  
-  FHI 360 · Lao PDR · Workday:FHI 360
-- **[Postdoctoral Research Fellow – Systems Neuroscientist/ Cell Biologist](https://jobrxiv.org/job/postdoctoral-research-fellow-systems-neuroscientist-cell-biologist/)** (48) `LMIC`  
-  Jobfront Academia · St. Lucia · RSS:jobRxiv postdoc
-- **[Research Fellow in Human Genetics & Data Science (Cardiovascular Disease)](https://jobrxiv.org/job/research-fellow-in-human-genetics-data-science-cardiovascular-disease-2/)** (39)  
-  Jobfront Academia · United Kingdom · RSS:jobRxiv postdoc
+- **[Director, Finance (Adv#134/2026).](https://career.icddrb.org/vacancy-preview/32292)** (107) `LMIC/focus`  
+  icddr,b · Bangladesh · Page:icddr,b
+- **[MERL Specialist (Ghana or USA)](https://lastmilehealth.applytojob.com/apply/UNXL27u4og/MERL-Specialist-Ghana-Or-USA)** (83) `LMIC/focus`  
+  Last Mile Health · Ghana, United States · Page:Last Mile Health
+- **[Field Program Coordinator (Ethiopia) x7](https://lastmilehealth.applytojob.com/apply/vRrS0TWwvY/Field-Program-Coordinator-Ethiopia-X7)** (82) `LMIC/focus`  
+  Last Mile Health · Ethiopia · Page:Last Mile Health
+- **[Regional Coordinator ( EAII Advisors)](https://apply.workable.com/j/E8D9721465)** (65) `LMIC/focus`  
+  Evidence Action · India · Workable:evidence-action
+- **[Senior Manager, Technical Support Unit (EAII Advisors)](https://apply.workable.com/j/733F3E238D)** (65) `LMIC/focus`  
+  Evidence Action · India · Workable:evidence-action
+- **[Research Associate](https://jobrxiv.org/job/research-associate-101/)** (52)  
+  Jobfront Academia · Canada · RSS:jobRxiv research assistant
+- **[Research Fellow (Climate and Health)](https://jobrxiv.org/job/research-fellow-climate-and-health/)** (46)  
+  Jobfront Academia · Singapore · RSS:jobRxiv postdoc
+- **[Principle Scientist Clin Pharm](https://jobrxiv.org/job/principle-scientist-clin-pharm/)** (40) `LMIC`  
+  Jobfront Industry · China · RSS:jobRxiv scientist
+- **[(Sr.) QA Scientist](https://jobrxiv.org/job/sr-qa-scientist-3/)** (40) `LMIC`  
+  Jobfront Industry · China · RSS:jobRxiv scientist
 
 ---
-496 open positions on the board, 7 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+494 open positions on the board, 7 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
