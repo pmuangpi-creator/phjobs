@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-24T19:32:57+00:00",
-  "duration_seconds": 280.6,
-  "sources_ok": 47,
+  "generated_at": "2026-12-25T07:39:03+00:00",
+  "duration_seconds": 296.9,
+  "sources_ok": 48,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 485,
-    "unique_ids": 515,
-    "carried_over": 86,
-    "delisted_by_source": 20,
+    "fetched": 511,
+    "unique_ids": 505,
+    "carried_over": 50,
+    "delisted_by_source": 14,
     "expired_dropped": 0,
-    "aged_out_no_deadline": 13,
-    "duplicates_collapsed": 8,
-    "published": 494,
-    "gate_rejected": 878,
-    "lmic_duty_station": 137,
-    "lmic_focus": 163,
-    "with_location": 339,
+    "aged_out_no_deadline": 14,
+    "duplicates_collapsed": 9,
+    "published": 482,
+    "gate_rejected": 875,
+    "lmic_duty_station": 128,
+    "lmic_focus": 154,
+    "with_location": 327,
     "doctoral": {
-      "routes": 53,
-      "fully_funded": 28,
+      "routes": 51,
+      "fully_funded": 27,
       "needs_home_affiliation": 0,
       "nationality_restricted": 0,
       "by_funding": {
-        "salaried": 26,
+        "salaried": 25,
         "stipend": 2,
-        "unstated": 25
+        "unstated": 24
       },
       "pinned": 26,
       "panel_warnings": [
@@ -39,11 +39,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 21
+    "digest_items": 14
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 3 descriptions fetched, 19 failed, 1341 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 19 failed, 1367 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 11 postings",
     "greenhouse:resolvetosavelives": "ok: 1 postings",
@@ -85,17 +85,17 @@
     "rss:jobRxiv search infectious disease": "disabled",
     "rss:jobRxiv search public health": "disabled",
     "sitemap:AcademicTransfer Netherlands": "ok: 30 entries",
-    "sitemap:Varbi Karolinska Institutet": "ok: 91 entries",
+    "sitemap:Varbi Karolinska Institutet": "ok: 89 entries",
     "sitemap:Varbi Linkoping University": "ok: 0 entries (sitemap valid, nothing posted)",
-    "sitemap:Varbi Lund University": "ok: 131 entries",
+    "sitemap:Varbi Lund University": "ok: 129 entries",
     "sitemap:Varbi Stockholm University": "ok: 66 entries",
     "sitemap:Varbi Umea University": "ok: 63 entries",
     "sitemap:Varbi University of Gothenburg": "ok: 0 entries (sitemap valid, nothing posted)",
-    "sitemap:Varbi Uppsala University": "ok: 134 entries",
+    "sitemap:Varbi Uppsala University": "ok: 133 entries",
     "workable:evidence-action": "ok: 41 postings",
     "workable:villagereach": "ok: 0 postings",
-    "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
-    "workday:Management Sciences for Health": "ok: 16 postings",
+    "workday:FHI 360": "ok: 32 postings",
+    "workday:Management Sciences for Health": "ok: 12 postings",
     "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
