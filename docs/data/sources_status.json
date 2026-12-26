@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-26T07:12:55+00:00",
-  "duration_seconds": 312.1,
+  "generated_at": "2026-12-26T18:03:48+00:00",
+  "duration_seconds": 298.2,
   "sources_ok": 47,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 479,
-    "unique_ids": 503,
+    "fetched": 478,
+    "unique_ids": 502,
     "carried_over": 82,
-    "delisted_by_source": 4,
+    "delisted_by_source": 6,
     "expired_dropped": 0,
     "aged_out_no_deadline": 14,
-    "duplicates_collapsed": 8,
-    "published": 481,
-    "gate_rejected": 870,
+    "duplicates_collapsed": 9,
+    "published": 479,
+    "gate_rejected": 871,
     "lmic_duty_station": 128,
-    "lmic_focus": 153,
-    "with_location": 327,
+    "lmic_focus": 152,
+    "with_location": 328,
     "doctoral": {
-      "routes": 52,
+      "routes": 50,
       "fully_funded": 27,
       "needs_home_affiliation": 0,
       "nationality_restricted": 0,
       "by_funding": {
         "salaried": 25,
         "stipend": 2,
-        "unstated": 25
+        "unstated": 23
       },
       "pinned": 26,
       "panel_warnings": [
@@ -39,7 +39,7 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 15
+    "digest_items": 14
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
