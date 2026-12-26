@@ -25,13 +25,18 @@
 - **[PhD in Sustainability science](https://lu.varbi.com/se/what:job/jobID:990918/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-15 · Salaried post
 
+### 1 new, scoring 30 or above
+
+- **[Grants Manager – Nigeria – M/F](https://ngojobsinafrica.com/job/grants-manager-nigeria-m-f-4/)** (109) `LMIC/focus`  
+  Ngojobsinafrica · Nigeria · RSS:NGO Jobs Africa Nigeria
+
 ### Closing within 3 days
 
 - **[Researcher in health economics](https://uu.varbi.com/se/what:job/jobID:999737/type:job/where:4/apply:1)** (32)  
   Uppsala universitet · Sweden · closes 2026-12-28 · Sitemap:Varbi Uppsala University
 
 ---
-481 open positions on the board, 0 of the new ones LMIC-related. 27 fully funded doctoral routes on the PhD page.
+481 open positions on the board, 1 of the new ones LMIC-related. 27 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 

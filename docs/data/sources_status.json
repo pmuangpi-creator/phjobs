@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-25T19:22:10+00:00",
-  "duration_seconds": 389.5,
-  "sources_ok": 44,
+  "generated_at": "2026-12-26T07:12:55+00:00",
+  "duration_seconds": 312.1,
+  "sources_ok": 47,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 470,
-    "unique_ids": 497,
-    "carried_over": 85,
-    "delisted_by_source": 5,
+    "fetched": 479,
+    "unique_ids": 503,
+    "carried_over": 82,
+    "delisted_by_source": 4,
     "expired_dropped": 0,
-    "aged_out_no_deadline": 8,
+    "aged_out_no_deadline": 14,
     "duplicates_collapsed": 8,
     "published": 481,
-    "gate_rejected": 852,
+    "gate_rejected": 870,
     "lmic_duty_station": 128,
-    "lmic_focus": 154,
+    "lmic_focus": 153,
     "with_location": 327,
     "doctoral": {
-      "routes": 51,
+      "routes": 52,
       "fully_funded": 27,
       "needs_home_affiliation": 0,
       "nationality_restricted": 0,
       "by_funding": {
         "salaried": 25,
         "stipend": 2,
-        "unstated": 24
+        "unstated": 25
       },
       "pinned": 26,
       "panel_warnings": [
@@ -39,11 +39,11 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 14
+    "digest_items": 15
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 0 failed, 1322 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 19 failed, 1330 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
     "greenhouse:onecampaign": "ok: 11 postings",
     "greenhouse:resolvetosavelives": "ok: 1 postings",
@@ -58,7 +58,7 @@
     "page:Living Goods": "ok: 9 candidate links",
     "page:OUCRU": "ok: 2 candidate links",
     "page:icddr,b": "ok: 2 candidate links",
-    "rss:KEMRI-Wellcome": "error: HTTPSConnectionPool(host='jobs.kemri-wellcome.org', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.kemri-wellcome.org', port=443) at 0x7f1c0155e0c0>, 'Connection to jobs.kemri-wellcome.org timed out. (connect timeout=40)'))",
+    "rss:KEMRI-Wellcome": "ok: 10 entries",
     "rss:LSHTM MRC The Gambia": "ok: 0 entries (feed valid, nothing posted)",
     "rss:LSHTM MRC Uganda": "ok: 0 entries (feed valid, nothing posted)",
     "rss:LSHTM all vacancies": "ok: 14 entries",
@@ -84,10 +84,10 @@
     "rss:jobRxiv search global health": "disabled",
     "rss:jobRxiv search infectious disease": "disabled",
     "rss:jobRxiv search public health": "disabled",
-    "sitemap:AcademicTransfer Netherlands": "error: HTTPSConnectionPool(host='www.academictransfer.com', port=443): Max retries exceeded with url: /sitemap-vacancies.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.academictransfer.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-    "sitemap:Varbi Karolinska Institutet": "ok: 89 entries",
+    "sitemap:AcademicTransfer Netherlands": "ok: 30 entries",
+    "sitemap:Varbi Karolinska Institutet": "ok: 86 entries",
     "sitemap:Varbi Linkoping University": "ok: 0 entries (sitemap valid, nothing posted)",
-    "sitemap:Varbi Lund University": "ok: 129 entries",
+    "sitemap:Varbi Lund University": "ok: 127 entries",
     "sitemap:Varbi Stockholm University": "ok: 66 entries",
     "sitemap:Varbi Umea University": "ok: 63 entries",
     "sitemap:Varbi University of Gothenburg": "ok: 0 entries (sitemap valid, nothing posted)",
@@ -95,7 +95,7 @@
     "workable:evidence-action": "ok: 41 postings",
     "workable:villagereach": "ok: 0 postings",
     "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
-    "workday:Management Sciences for Health": "error: 429 from https://msh.wd503.myworkdayjobs.com/wday/cxs/msh/External/jobs",
+    "workday:Management Sciences for Health": "ok: 12 postings",
     "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
