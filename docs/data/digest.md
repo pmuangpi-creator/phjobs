@@ -31,7 +31,7 @@
   Uppsala universitet · Sweden · closes 2026-12-28 · Sitemap:Varbi Uppsala University
 
 ---
-478 open positions on the board, 0 of the new ones LMIC-related. 27 fully funded doctoral routes on the PhD page.
+479 open positions on the board, 0 of the new ones LMIC-related. 27 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
