@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T22:45:15+00:00",
-  "duration_seconds": 280.9,
-  "sources_ok": 47,
+  "generated_at": "2026-12-27T07:03:43+00:00",
+  "duration_seconds": 252.5,
+  "sources_ok": 49,
   "sources_total": 56,
   "wrote_data": true,
   "dry_run": false,
   "stats": {
-    "fetched": 477,
-    "unique_ids": 502,
-    "carried_over": 82,
-    "delisted_by_source": 0,
+    "fetched": 561,
+    "unique_ids": 504,
+    "carried_over": 0,
+    "delisted_by_source": 3,
     "expired_dropped": 0,
     "aged_out_no_deadline": 14,
-    "duplicates_collapsed": 9,
+    "duplicates_collapsed": 11,
     "published": 479,
     "gate_rejected": 872,
-    "lmic_duty_station": 128,
-    "lmic_focus": 152,
-    "with_location": 328,
+    "lmic_duty_station": 127,
+    "lmic_focus": 154,
+    "with_location": 327,
     "doctoral": {
       "routes": 50,
       "fully_funded": 27,
@@ -39,13 +39,13 @@
         "Hong Kong PhD Fellowship Scheme 2027/28: the inferred date 2026-12-01 is in the past, so confirm the real one"
       ]
     },
-    "digest_items": 14
+    "digest_items": 16
   },
   "sources": {
     "bamboohr:idinsight": "ok: 0 postings",
-    "full-descriptions": "ok: 0 descriptions fetched, 19 failed, 1330 skipped",
+    "full-descriptions": "ok: 0 descriptions fetched, 21 failed, 1412 skipped",
     "greenhouse:dimagi": "ok: 1 postings",
-    "greenhouse:onecampaign": "ok: 11 postings",
+    "greenhouse:onecampaign": "ok: 13 postings",
     "greenhouse:resolvetosavelives": "ok: 1 postings",
     "lever:ghcorps": "ok: 0 postings",
     "lever:wr": "ok: 38 postings",
@@ -94,9 +94,9 @@
     "sitemap:Varbi Uppsala University": "ok: 133 entries",
     "workable:evidence-action": "ok: 41 postings",
     "workable:villagereach": "ok: 0 postings",
-    "workday:FHI 360": "error: 429 from https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs",
+    "workday:FHI 360": "ok: 31 postings",
     "workday:Management Sciences for Health": "ok: 12 postings",
-    "workday:PATH": "error: 429 from https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs",
+    "workday:PATH": "ok: 51 postings",
     "worldbank-income-groups": "ok: 217 economies from the World Bank"
   }
 }

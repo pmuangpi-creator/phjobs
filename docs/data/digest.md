@@ -25,13 +25,20 @@
 - **[PhD in Sustainability science](https://lu.varbi.com/se/what:job/jobID:990918/type:job/where:4/apply:1)**  
   Lunds universitet · Sweden · closes 2027-01-15 · Salaried post
 
+### 2 new, scoring 30 or above
+
+- **[Policy and Advocacy Manager, The Netherlands](https://job-boards.greenhouse.io/onecampaign/jobs/6304497004)** (41) `focus`  
+  Onecampaign · Belgium · Greenhouse:onecampaign
+- **[Policy and Advocacy Manager, EU](https://job-boards.greenhouse.io/onecampaign/jobs/6304476004)** (33) `focus`  
+  Onecampaign · Belgium · Greenhouse:onecampaign
+
 ### Closing within 3 days
 
 - **[Researcher in health economics](https://uu.varbi.com/se/what:job/jobID:999737/type:job/where:4/apply:1)** (32)  
   Uppsala universitet · Sweden · closes 2026-12-28 · Sitemap:Varbi Uppsala University
 
 ---
-479 open positions on the board, 0 of the new ones LMIC-related. 27 fully funded doctoral routes on the PhD page.
+479 open positions on the board, 2 of the new ones LMIC-related. 27 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
