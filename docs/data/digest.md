@@ -25,13 +25,26 @@
 - **[PhD Position in Medical Imaging with a Focus on Cancer](https://uu.varbi.com/se/what:job/jobID:997090/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-12 · Salaried post
 
+### 5 new, scoring 30 or above
+
+- **[Research Assistant, Population and Global Health [LKCMedicine]](https://jobrxiv.org/job/research-assistant-population-and-global-health-lkcmedicine-2/)** (68) `focus`  
+  Jobfront Academia · Singapore, United Kingdom · RSS:jobRxiv research assistant
+- **[Research Assistant/Associate, Population and Global Health [LKCMedicine]](https://jobrxiv.org/job/research-assistant-associate-population-and-global-health-lkcmedicine/)** (68) `focus`  
+  Jobfront Academia · Singapore, United Kingdom · RSS:jobRxiv research assistant
+- **[Research Officer (1 Post) - Dar Sep 29, 2026](https://ihi.or.tz/en/our-job-posts/job/356/details/)** (63) `LMIC/focus`  
+  Ifakara Health Institute · Tanzania · Page:Ifakara Health Institute
+- **[Specimen Receptionist with the Clinical and Diagnostic Services (Adv#165/2026).](https://career.icddrb.org/vacancy-preview/32323)** (56) `LMIC/focus`  
+  icddr,b · Bangladesh · Page:icddr,b
+- **[Experienced Scientist MSAT](https://jobrxiv.org/job/experienced-scientist-msat/)** (47) `focus`  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
+
 ### Closing within 3 days
 
 - **[Postdoctoral Researcher in Human Genetics of Liver and Cardiometabolic Diseases](https://ki.varbi.com/se/what:job/jobID:998355/type:job/where:4/apply:1)** (34)  
   Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Sitemap:Varbi Karolinska Institutet
 
 ---
-471 open positions on the board, 0 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+465 open positions on the board, 5 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
