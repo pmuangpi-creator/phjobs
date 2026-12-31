@@ -27,8 +27,8 @@
 
 ### 1 new, scoring 30 or above
 
-- **[Assistant Medical Technologist with the Clinical and Diagnostic Services (Adv#166/2026).](https://career.icddrb.org/vacancy-preview/32324)** (71) `LMIC/focus`  
-  icddr,b · Bangladesh · Page:icddr,b
+- **[Supply Chain Specialist (EAII Advisors)](https://apply.workable.com/j/5DC66D7A21)** (69) `LMIC/focus`  
+  Evidence Action · India · Workable:evidence-action
 
 ### Closing within 3 days
 
@@ -40,7 +40,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
 
 ---
-461 open positions on the board, 1 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+453 open positions on the board, 1 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
