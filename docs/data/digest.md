@@ -25,13 +25,22 @@
 - **[PhD Position in Medical Imaging with a Focus on Cancer](https://uu.varbi.com/se/what:job/jobID:997090/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-12 · Salaried post
 
+### 1 new, scoring 30 or above
+
+- **[Assistant Medical Technologist with the Clinical and Diagnostic Services (Adv#166/2026).](https://career.icddrb.org/vacancy-preview/32324)** (71) `LMIC/focus`  
+  icddr,b · Bangladesh · Page:icddr,b
+
 ### Closing within 3 days
 
 - **[Postdoctoral Researcher in Human Genetics of Liver and Cardiometabolic Diseases](https://ki.varbi.com/se/what:job/jobID:998355/type:job/where:4/apply:1)** (34)  
   Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Sitemap:Varbi Karolinska Institutet
+- **[Postdoctoral Researcher in Implementation Research in Primary Health Care](https://ki.varbi.com/se/what:job/jobID:1001496/type:job/where:4/apply:1)** (50)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
+- **[Biostatistician for the Unit of Biostatistics](https://ki.varbi.com/se/what:job/jobID:1000915/type:job/where:4/apply:1)** (35)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
 
 ---
-466 open positions on the board, 0 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+461 open positions on the board, 1 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
