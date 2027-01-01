@@ -1,9 +1,5 @@
 ### Funded doctoral routes closing within 21 days
 
-- **[Associate Researcher in Translational Oncogenomics and Bioinformatics](https://lu.varbi.com/se/what:job/jobID:991326/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-31 · Salaried post
-- **[Doctoral student in Microglial Modulation of Neural Circuits in Alzheimer’s Disease: Mechanisms and Therapeutic Strategies](https://lu.varbi.com/se/what:job/jobID:1000344/type:job/where:4/apply:1)**  
-  Lunds universitet · Sweden · closes 2026-12-31 · Salaried post
 - **[Cancer bioinformatician in translational lung cancer proteomics research](https://ki.varbi.com/en/what:job/jobID:1000838/type:job/where:4/apply:1)**  
   Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Salaried post
 - **[PhD position in Bayesian modelling of PET data](https://uu.varbi.com/se/what:job/jobID:991075/type:job/where:4/apply:1)**  
@@ -24,11 +20,17 @@
   Lunds universitet · Sweden · closes 2027-01-11 · Salaried post
 - **[PhD Position in Medical Imaging with a Focus on Cancer](https://uu.varbi.com/se/what:job/jobID:997090/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-12 · Salaried post
+- **[PhD in Sustainability science](https://lu.varbi.com/se/what:job/jobID:990918/type:job/where:4/apply:1)**  
+  Lunds universitet · Sweden · closes 2027-01-15 · Salaried post
+- **[PhD student in Indoor Climate and Climate Adaptation of Building Stocks](https://uu.varbi.com/se/what:job/jobID:990995/type:job/where:4/apply:1)**  
+  Uppsala universitet · Sweden · closes 2027-01-15 · Salaried post
 
-### 1 new, scoring 30 or above
+### 2 new, scoring 30 or above
 
-- **[Supply Chain Specialist (EAII Advisors)](https://apply.workable.com/j/5DC66D7A21)** (69) `LMIC/focus`  
-  Evidence Action · India · Workable:evidence-action
+- **[Research Fellow (ITD-DIB-2026-21)](https://jobs.lshtm.ac.uk/rss/click.aspx?ref=ITD-DIB-2026-21)** (42) `focus`  
+  Academic · United Kingdom · RSS:LSHTM infectious and tropical diseases
+- **[Senior Lead Data Scientist](https://jobrxiv.org/job/senior-lead-data-scientist-4/)** (40) `focus`  
+  Jobfront Industry · location not stated · RSS:jobRxiv scientist
 
 ### Closing within 3 days
 
@@ -40,7 +42,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
 
 ---
-453 open positions on the board, 1 of the new ones LMIC-related. 28 fully funded doctoral routes on the PhD page.
+446 open positions on the board, 2 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
