@@ -25,12 +25,10 @@
 - **[PhD student in Indoor Climate and Climate Adaptation of Building Stocks](https://uu.varbi.com/se/what:job/jobID:990995/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-15 · Salaried post
 
-### 2 new, scoring 30 or above
+### 1 new, scoring 30 or above
 
-- **[Research Fellow (ITD-DIB-2026-21)](https://jobs.lshtm.ac.uk/rss/click.aspx?ref=ITD-DIB-2026-21)** (42) `focus`  
-  Academic · United Kingdom · RSS:LSHTM infectious and tropical diseases
-- **[Senior Lead Data Scientist](https://jobrxiv.org/job/senior-lead-data-scientist-4/)** (40) `focus`  
-  Jobfront Industry · location not stated · RSS:jobRxiv scientist
+- **[Clinical Officer (1 post) - Bagamoyo Oct 02, 2026](https://ihi.or.tz/en/our-job-posts/job/357/details/)** (63) `LMIC/focus`  
+  Ifakara Health Institute · Tanzania · Page:Ifakara Health Institute
 
 ### Closing within 3 days
 
@@ -42,7 +40,7 @@
   Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
 
 ---
-446 open positions on the board, 2 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
+448 open positions on the board, 1 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
