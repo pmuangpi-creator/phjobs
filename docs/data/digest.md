@@ -1,7 +1,5 @@
 ### Funded doctoral routes closing within 21 days
 
-- **[Cancer bioinformatician in translational lung cancer proteomics research](https://ki.varbi.com/en/what:job/jobID:1000838/type:job/where:4/apply:1)**  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Salaried post
 - **[PhD position in Bayesian modelling of PET data](https://uu.varbi.com/se/what:job/jobID:991075/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-04 · Salaried post
 - **[Doctoral student in adipocyte biology](https://lu.varbi.com/se/what:job/jobID:1001111/type:job/where:4/apply:1)**  
@@ -25,22 +23,19 @@
 - **[PhD student in Indoor Climate and Climate Adaptation of Building Stocks](https://uu.varbi.com/se/what:job/jobID:990995/type:job/where:4/apply:1)**  
   Uppsala universitet · Sweden · closes 2027-01-15 · Salaried post
 
-### 1 new, scoring 30 or above
-
-- **[Clinical Officer (1 post) - Bagamoyo Oct 02, 2026](https://ihi.or.tz/en/our-job-posts/job/357/details/)** (63) `LMIC/focus`  
-  Ifakara Health Institute · Tanzania · Page:Ifakara Health Institute
-
 ### Closing within 3 days
 
-- **[Postdoctoral Researcher in Human Genetics of Liver and Cardiometabolic Diseases](https://ki.varbi.com/se/what:job/jobID:998355/type:job/where:4/apply:1)** (34)  
-  Karolinska Institutet (KI) · Sweden · closes 2027-01-01 · Sitemap:Varbi Karolinska Institutet
 - **[Postdoctoral Researcher in Implementation Research in Primary Health Care](https://ki.varbi.com/se/what:job/jobID:1001496/type:job/where:4/apply:1)** (50)  
   Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
 - **[Biostatistician for the Unit of Biostatistics](https://ki.varbi.com/se/what:job/jobID:1000915/type:job/where:4/apply:1)** (35)  
   Karolinska Institutet (KI) · Sweden · closes 2027-01-03 · Sitemap:Varbi Karolinska Institutet
+- **[Up to two research assistant positions in Kidney Disease Epidemiology](https://ki.varbi.com/se/what:job/jobID:1002170/type:job/where:4/apply:1)** (44)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-05 · Sitemap:Varbi Karolinska Institutet
+- **[Postdoctoral researcher on the role of the intestine in cardiometabolic disease](https://ki.varbi.com/se/what:job/jobID:1001628/type:job/where:4/apply:1)** (37)  
+  Karolinska Institutet (KI) · Sweden · closes 2027-01-05 · Sitemap:Varbi Karolinska Institutet
 
 ---
-448 open positions on the board, 1 of the new ones LMIC-related. 26 fully funded doctoral routes on the PhD page.
+441 open positions on the board, 0 of the new ones LMIC-related. 25 fully funded doctoral routes on the PhD page.
 
 [Open the board](https://pmuangpi-creator.github.io/phjobs/) · [Doctoral routes](https://pmuangpi-creator.github.io/phjobs/phd.html)
 
